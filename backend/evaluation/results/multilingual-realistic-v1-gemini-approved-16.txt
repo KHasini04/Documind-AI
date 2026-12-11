@@ -1,0 +1,9 @@
+OFFICIAL — APPROVED QUESTIONS ONLY
+Dataset review label: approved
+Question review counts: approved=16, human_reviewed=0, pending=0, rejected=0
+GEMINI EMBEDDINGS — approved synthetic benchmark, not real-world validation
+Dataset: multilingual-realistic-v1; K=3; candidates=10
+method recall precision MRR(returned list) nDCG hit_rate empty_accuracy mean_ms
+bm25 0.5521 0.3958 0.7188 0.5926 0.7500 n/a 2.0884
+dense 1.0000 0.6667 1.0000 0.9866 1.0000 n/a 476.2286
+hybrid 1.0000 0.6667 1.0000 0.9671 1.0000 n/a 470.2600

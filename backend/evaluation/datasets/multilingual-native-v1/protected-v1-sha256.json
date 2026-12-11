@@ -1,0 +1,18 @@
+{
+  "evaluation\\datasets\\multilingual-realistic-v1-approved-16.json": "748b493fa67445e41135e487dfc975013457aac81acaf49dcc03af4762046ae4",
+  "evaluation\\datasets\\multilingual-realistic-v1-approved-academic-q01-q02-q03.json": "d5c4f81b56fb0d7e1a3d203d101b7e4949ed386cbf6c984a0712b238c2b0e412",
+  "evaluation\\datasets\\multilingual-realistic-v1-approved-academic-q01-q02.json": "3fee1c835e291635d8e1d1131e0210b70400a5fd8fc1a1d16b6e83f74ce563bf",
+  "evaluation\\datasets\\multilingual-realistic-v1-approved-academic-q01.json": "9b739b41973cd78addcaf19d17316fac2816d440b752403fc2310c9f77bfaef6",
+  "evaluation\\datasets\\multilingual-realistic-v1-corpus.md": "900528bf9dc7096bcb089c4d26d3532b2de57adf6cc18af7c634d5846c7a35bd",
+  "evaluation\\datasets\\multilingual-realistic-v1-human-review.md": "69ce3f010c9fe656e7d5525745c9484bdef12a8adea8dd6e47b02d45e982d5e5",
+  "evaluation\\datasets\\multilingual-realistic-v1-README.md": "6fe278da16b55d9afcff77619197fd2853988babb040c07db31a7fd2864c9bde",
+  "evaluation\\datasets\\multilingual-realistic-v1-review-working.before-13-decisions-20261125T104412402758+0530.json.bak": "990c4ce1e2da3da05c17e8f9eba239973387f85b5ea964185983a0427164cbfa",
+  "evaluation\\datasets\\multilingual-realistic-v1-review-working.json": "2dcd7a92e59a0e1fe4a019956c96be8f3dc19cbbc7428a350d8fca97c5d0d637",
+  "evaluation\\datasets\\multilingual-realistic-v1.json": "be43d024a5a804b74c3d17783dcc510bdbbe48cd3163d43d122e24e74fc6f962",
+  "evaluation\\datasets\\synthetic-v1.json": "dd01bc2319cef36ba2174f31080261c9cc604b0e8acc246ea9b5f0a5bf0f22fe",
+  "evaluation\\results\\multilingual-realistic-v1-gemini-approved-16-analysis.md": "bed403b65ca73e0cab03437a5cacc6d9d750126dcf4fd0e0a2464d282892a438",
+  "evaluation\\results\\multilingual-realistic-v1-gemini-approved-16.json": "d4c794a299446bca393c2229921386dc6008c114f141f162f82a5a0a2ce4a3d9",
+  "evaluation\\results\\multilingual-realistic-v1-gemini-approved-16.txt": "535e208292cc7c1d117cb79f79bfe5ad61087cbf237084ff1b5af2e61d245590",
+  "evaluation\\results\\synthetic-v1-example.json": "5925095682128849978b2baabd4a7768b585b0f9be1865b79717efd793996a5b",
+  "evaluation\\results\\synthetic-v1-example.txt": "41df1259d91eb1dd57e31bfd6800352279229b30461eee5c02c3a88aac578105"
+}

@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-11-28T13:35:00.000000+05:30",
+  "previous_corpus_sha256": "4abc044d2358f8e8229cb7b6543e9136413a999b54c62f2e2fd4180a8b668494",
+  "segmentation": "production_aligned_chunk_v1",
+  "preserved_files": {
+    "te-language-resources.source.html": "e59621d359a49b118745ffbd8cc40bbf995c39f2ee2cbf4e637bd1ef5f76eb3c",
+    "te-language-resources.corpus.txt": "860857bd1a59c0c1e304a398c66a33d6effa5d28e08d8dcea2cbfa024dd79346",
+    "source-map.json": "6fd56c7670ee47f208797756fd3a8cb1edb4bdd2767fa3c277db72362eb43322",
+    "protected-v1-sha256.json": "51de45fd71fbd7649d2bf83760a3cc855975777e4c1d4dc82d15e2a81147f9e9"
+  },
+  "new_source_hashes": {
+    "hi-metrology.language-evidence.html": "9a8b54d0233048e439a9c484b8a9a6c9f757f705e934762c14373bf89a77c791",
+    "hi-metrology.source.html": "3dd6554366f2d9225d0784ba0c084684ecc5eb72f5680b35de6c55d9f58c81be",
+    "hi-water-security.language-evidence.html": "3a53d508ddb6f6870fdb5d4b7c999f415f9c43e0b5225d4fe2b9ca3bd23bd9e6",
+    "hi-water-security.source.html": "02ef332ccaed9964d93823d6988991d8768c701621bc06d3c568f30d84dc12bf",
+    "pib-reuse-policy.source.html": "cdfdfa93b1e5bf8cc6fd0753eae2ab6922d3b38109fa56bfb251f04b19b2d9af",
+    "te-teacher-sustainability.source.html": "8de02385c5eb5cecd7c754bec7ea61e3aaa9e5b91fd9d25638a01e0095b55c67"
+  },
+  "protected_v1_hashes_matching": 16
+}

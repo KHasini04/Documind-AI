@@ -1,0 +1,2468 @@
+{
+  "result_schema_version": 2,
+  "dataset_schema_version": 2,
+  "synthetic_documents": 0,
+  "published_documents": 2,
+  "dataset_version": "multilingual-native-v1",
+  "dataset_sha256": "b685337d25bf8dc5bc59e4ca624441eac15e91c05efd070ee60b2374ce5c07d1",
+  "evaluation_mode": "official",
+  "review_status_counts": {
+    "approved": 24,
+    "human_reviewed": 0,
+    "pending": 0,
+    "rejected": 0
+  },
+  "label_status": "approved",
+  "mode": "bm25_lexical_no_embeddings",
+  "methods": [
+    "bm25"
+  ],
+  "embedding_configuration": {
+    "provider": null,
+    "model": null,
+    "dimensions": null,
+    "batch_size": null,
+    "max_retries": null,
+    "timeout_seconds": null,
+    "distance": null,
+    "document_format": null,
+    "query_format": null
+  },
+  "started_at": null,
+  "completed_at": null,
+  "pipeline_version": "benchmark-v1",
+  "database_backend": "isolated_sqlite",
+  "vector_backend": null,
+  "dependency_versions": {
+    "google-genai": "2.34.0",
+    "chromadb": "1.5.9"
+  },
+  "corpus_sha256": {
+    "te-language-resources.corpus.txt": "860857bd1a59c0c1e304a398c66a33d6effa5d28e08d8dcea2cbfa024dd79346",
+    "te-teacher-sustainability.corpus.txt": "bcdd49289f9221e88c3aba0530e96ee755054684342585b480209634afb4dce7"
+  },
+  "k": 3,
+  "candidate_limit": 10,
+  "rrf_constant": 60,
+  "rows": [
+    {
+      "query_id": "te-lang-q01",
+      "document_id": "te-language-resources",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "bfea5887ddd1d0dae6ea880710973ec6d1681e679d4b7b2f249d995619652da9",
+          "score": 9.536412995326176,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "70003922801ca19c892f0f60652df55ec0f386ed9288703b40a0066de9e4a41d",
+          "score": 9.489978990931412,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "ce858853a2f1879b74aac33213403d08e9be651223de184d733ba0ac331136a3",
+          "score": 5.376202494057231,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "b2620dba0bf7bc0030b433175e1791dfe97dab9af545f66d912023bce1b3bf08",
+          "score": 5.0206793476294065,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3d4f4e6402aec25e07e2f852681166c5682108cbe64342acb2f16fb17850d985",
+          "score": 4.455770449275947,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f5619549d725754a5e95834112540bcabd53fa29a7fd4928c7c66b1a57fcd7de",
+          "score": 4.449615843903146,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "71c6c9e680cdb0a61ad77b97cd27260f2dcb4768361fc7a96fd633c1f414fbfd",
+          "score": 4.424895626061114,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "af57ec6fffd5048a8ec9d119516c667214402d4094c68d59e5572d3bac876834",
+          "score": 4.262994284677904,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "1595bb280026ff5e4affadd710a7a7bfd369eb4ed250c974622eee412e59b67f",
+          "score": 4.0887143214446535,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9b50f6741380adf40b70db04990256223aadceb679948d8528f7290f043bf535",
+          "score": 3.8672251516829004,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "bfea5887ddd1d0dae6ea880710973ec6d1681e679d4b7b2f249d995619652da9",
+        "70003922801ca19c892f0f60652df55ec0f386ed9288703b40a0066de9e4a41d",
+        "ce858853a2f1879b74aac33213403d08e9be651223de184d733ba0ac331136a3"
+      ],
+      "latency_ms": 5.819199839606881,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-lang-q02",
+      "document_id": "te-language-resources",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "af57ec6fffd5048a8ec9d119516c667214402d4094c68d59e5572d3bac876834",
+          "score": 15.140372682689843,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "71c6c9e680cdb0a61ad77b97cd27260f2dcb4768361fc7a96fd633c1f414fbfd",
+          "score": 4.474463982046104,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e29107af2c7a30bf00fd7ec9a8130c4563dea3d8326ea8c373f04a2e934d4845",
+          "score": 4.12194859421262,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c494d74f77439767de20157b46462491e6f7906fa557fa69708f2e66969a93d9",
+          "score": 3.733791432132229,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "81247b64522e0d2c7849a0d64d78f0660eebb9f75fbbe2fdfb67fa6617ff603c",
+          "score": 3.181017369686895,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "795d6718676bf578a55afbd0dde4a624b3b8a9cde2b9b7addbbfb699da224e17",
+          "score": 2.5434470452740814,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3d4f4e6402aec25e07e2f852681166c5682108cbe64342acb2f16fb17850d985",
+          "score": 2.4662836678985505,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9b50f6741380adf40b70db04990256223aadceb679948d8528f7290f043bf535",
+          "score": 2.3844347299918303,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79",
+          "score": 1.2647777958231605,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "bfea5887ddd1d0dae6ea880710973ec6d1681e679d4b7b2f249d995619652da9",
+          "score": 1.2349960247101142,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "af57ec6fffd5048a8ec9d119516c667214402d4094c68d59e5572d3bac876834",
+        "71c6c9e680cdb0a61ad77b97cd27260f2dcb4768361fc7a96fd633c1f414fbfd",
+        "e29107af2c7a30bf00fd7ec9a8130c4563dea3d8326ea8c373f04a2e934d4845"
+      ],
+      "latency_ms": 4.718099953606725,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-lang-q03",
+      "document_id": "te-language-resources",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "795d6718676bf578a55afbd0dde4a624b3b8a9cde2b9b7addbbfb699da224e17",
+          "score": 13.611115566007504,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0e4fe4243dc894518de298c630c61686f71008dbc7f00b5b932039fff045fe17",
+          "score": 2.7438302600680426,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "8744cae07fc17b090eeeae902e7054cf2baa38bcbf11c8d9d58ae9a9c01da249",
+          "score": 2.5992635985646397,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e2788890eb82032d93379e3e2560cb167fe0c3bdeedde743514532381165b7a7",
+          "score": 2.2329024014083743,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79",
+          "score": 2.072695275346828,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "af57ec6fffd5048a8ec9d119516c667214402d4094c68d59e5572d3bac876834",
+          "score": 1.9767522835255884,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "1595bb280026ff5e4affadd710a7a7bfd369eb4ed250c974622eee412e59b67f",
+          "score": 1.7265094385042938,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "81247b64522e0d2c7849a0d64d78f0660eebb9f75fbbe2fdfb67fa6617ff603c",
+          "score": 1.722926564127381,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "40cc50a7c8d035f344600ff0117cb7f7c0731cbb9946f4cdcab36c6c5c9195f3",
+          "score": 1.3600578918264816,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c494d74f77439767de20157b46462491e6f7906fa557fa69708f2e66969a93d9",
+          "score": 1.2518415386452002,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "795d6718676bf578a55afbd0dde4a624b3b8a9cde2b9b7addbbfb699da224e17",
+        "0e4fe4243dc894518de298c630c61686f71008dbc7f00b5b932039fff045fe17",
+        "8744cae07fc17b090eeeae902e7054cf2baa38bcbf11c8d9d58ae9a9c01da249"
+      ],
+      "latency_ms": 3.918800037354231,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-lang-q04",
+      "document_id": "te-language-resources",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "semantic_paraphrase",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79",
+          "score": 11.075186578762343,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f1fea761b2a8c1efea1ab1f71765851aebdd767f51ed22b0586b8804122bf0e5",
+          "score": 5.499679936072717,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0e4fe4243dc894518de298c630c61686f71008dbc7f00b5b932039fff045fe17",
+          "score": 3.493072463662538,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f5619549d725754a5e95834112540bcabd53fa29a7fd4928c7c66b1a57fcd7de",
+          "score": 2.436508246584812,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e2788890eb82032d93379e3e2560cb167fe0c3bdeedde743514532381165b7a7",
+          "score": 2.2790180860170928,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c494d74f77439767de20157b46462491e6f7906fa557fa69708f2e66969a93d9",
+          "score": 2.2078268251377025,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "ce858853a2f1879b74aac33213403d08e9be651223de184d733ba0ac331136a3",
+          "score": 2.085204676563623,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "b2620dba0bf7bc0030b433175e1791dfe97dab9af545f66d912023bce1b3bf08",
+          "score": 1.949572982377425,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "bfea5887ddd1d0dae6ea880710973ec6d1681e679d4b7b2f249d995619652da9",
+          "score": 1.6074727632262953,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e29107af2c7a30bf00fd7ec9a8130c4563dea3d8326ea8c373f04a2e934d4845",
+          "score": 0.4185428207413862,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79",
+        "f1fea761b2a8c1efea1ab1f71765851aebdd767f51ed22b0586b8804122bf0e5",
+        "0e4fe4243dc894518de298c630c61686f71008dbc7f00b5b932039fff045fe17"
+      ],
+      "latency_ms": 3.7626998964697123,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-lang-q05",
+      "document_id": "te-language-resources",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "semantic_paraphrase",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "3d4f4e6402aec25e07e2f852681166c5682108cbe64342acb2f16fb17850d985",
+          "score": 5.587158926579393,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0e4fe4243dc894518de298c630c61686f71008dbc7f00b5b932039fff045fe17",
+          "score": 5.272886868539364,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "1595bb280026ff5e4affadd710a7a7bfd369eb4ed250c974622eee412e59b67f",
+          "score": 4.853447424952283,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "795d6718676bf578a55afbd0dde4a624b3b8a9cde2b9b7addbbfb699da224e17",
+          "score": 3.9747394051638327,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79",
+          "score": 2.9389164360444417,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "81247b64522e0d2c7849a0d64d78f0660eebb9f75fbbe2fdfb67fa6617ff603c",
+          "score": 2.099529366827011,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "af57ec6fffd5048a8ec9d119516c667214402d4094c68d59e5572d3bac876834",
+          "score": 2.089442441432458,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "8744cae07fc17b090eeeae902e7054cf2baa38bcbf11c8d9d58ae9a9c01da249",
+          "score": 2.011355667691571,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "70003922801ca19c892f0f60652df55ec0f386ed9288703b40a0066de9e4a41d",
+          "score": 1.7108097416574721,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "ce858853a2f1879b74aac33213403d08e9be651223de184d733ba0ac331136a3",
+          "score": 1.6693487422410895,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "3d4f4e6402aec25e07e2f852681166c5682108cbe64342acb2f16fb17850d985",
+        "0e4fe4243dc894518de298c630c61686f71008dbc7f00b5b932039fff045fe17",
+        "1595bb280026ff5e4affadd710a7a7bfd369eb4ed250c974622eee412e59b67f"
+      ],
+      "latency_ms": 4.774099914357066,
+      "metrics": {
+        "recall": 0.5,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.39480936517049525,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-lang-q06",
+      "document_id": "te-language-resources",
+      "language": "en",
+      "document_language": "te",
+      "language_pair": "en->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "semantic_paraphrase",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "b2620dba0bf7bc0030b433175e1791dfe97dab9af545f66d912023bce1b3bf08",
+          "score": 5.3802309939577775,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "40cc50a7c8d035f344600ff0117cb7f7c0731cbb9946f4cdcab36c6c5c9195f3",
+          "score": 2.9957513158379676,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e29107af2c7a30bf00fd7ec9a8130c4563dea3d8326ea8c373f04a2e934d4845",
+          "score": 2.6412009240362524,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9b50f6741380adf40b70db04990256223aadceb679948d8528f7290f043bf535",
+          "score": 2.506652402770308,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "81247b64522e0d2c7849a0d64d78f0660eebb9f75fbbe2fdfb67fa6617ff603c",
+          "score": 2.0382850062683278,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "b2620dba0bf7bc0030b433175e1791dfe97dab9af545f66d912023bce1b3bf08",
+        "40cc50a7c8d035f344600ff0117cb7f7c0731cbb9946f4cdcab36c6c5c9195f3",
+        "e29107af2c7a30bf00fd7ec9a8130c4563dea3d8326ea8c373f04a2e934d4845"
+      ],
+      "latency_ms": 4.157699877396226,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 5,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-lang-q07",
+      "document_id": "te-language-resources",
+      "language": "en",
+      "document_language": "te",
+      "language_pair": "en->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "e29107af2c7a30bf00fd7ec9a8130c4563dea3d8326ea8c373f04a2e934d4845",
+          "score": 13.814769866652034,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9b50f6741380adf40b70db04990256223aadceb679948d8528f7290f043bf535",
+          "score": 7.043165028233016,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "af57ec6fffd5048a8ec9d119516c667214402d4094c68d59e5572d3bac876834",
+          "score": 4.417822267452252,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "ce858853a2f1879b74aac33213403d08e9be651223de184d733ba0ac331136a3",
+          "score": 2.000914104357679,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "e29107af2c7a30bf00fd7ec9a8130c4563dea3d8326ea8c373f04a2e934d4845",
+        "9b50f6741380adf40b70db04990256223aadceb679948d8528f7290f043bf535",
+        "af57ec6fffd5048a8ec9d119516c667214402d4094c68d59e5572d3bac876834"
+      ],
+      "latency_ms": 3.6884001456201077,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 4,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-lang-q08",
+      "document_id": "te-language-resources",
+      "language": "hi",
+      "document_language": "te",
+      "language_pair": "hi->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "40cc50a7c8d035f344600ff0117cb7f7c0731cbb9946f4cdcab36c6c5c9195f3",
+          "score": 4.462196484419218,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "40cc50a7c8d035f344600ff0117cb7f7c0731cbb9946f4cdcab36c6c5c9195f3"
+      ],
+      "latency_ms": 3.6826999858021736,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 1,
+        "top_k_returned_count": 1
+      }
+    },
+    {
+      "query_id": "te-lang-q09",
+      "document_id": "te-language-resources",
+      "language": "mixed",
+      "document_language": "te",
+      "language_pair": "mixed->te",
+      "language_components": [
+        "te",
+        "en"
+      ],
+      "answerability": "answerable",
+      "category": "terminology_mismatch",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "ce858853a2f1879b74aac33213403d08e9be651223de184d733ba0ac331136a3",
+          "score": 7.531607143791541,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9b50f6741380adf40b70db04990256223aadceb679948d8528f7290f043bf535",
+          "score": 6.170547508489577,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "70003922801ca19c892f0f60652df55ec0f386ed9288703b40a0066de9e4a41d",
+          "score": 2.702101442638357,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e29107af2c7a30bf00fd7ec9a8130c4563dea3d8326ea8c373f04a2e934d4845",
+          "score": 2.6412009240362524,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "b2620dba0bf7bc0030b433175e1791dfe97dab9af545f66d912023bce1b3bf08",
+          "score": 2.239438346195476,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f1fea761b2a8c1efea1ab1f71765851aebdd767f51ed22b0586b8804122bf0e5",
+          "score": 2.1956116537546584,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f5619549d725754a5e95834112540bcabd53fa29a7fd4928c7c66b1a57fcd7de",
+          "score": 2.129441200195602,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0e4fe4243dc894518de298c630c61686f71008dbc7f00b5b932039fff045fe17",
+          "score": 1.986083600630367,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "71c6c9e680cdb0a61ad77b97cd27260f2dcb4768361fc7a96fd633c1f414fbfd",
+          "score": 1.8964272258675692,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "8744cae07fc17b090eeeae902e7054cf2baa38bcbf11c8d9d58ae9a9c01da249",
+          "score": 1.7789909795595846,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "ce858853a2f1879b74aac33213403d08e9be651223de184d733ba0ac331136a3",
+        "9b50f6741380adf40b70db04990256223aadceb679948d8528f7290f043bf535",
+        "70003922801ca19c892f0f60652df55ec0f386ed9288703b40a0066de9e4a41d"
+      ],
+      "latency_ms": 4.648899892345071,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-lang-q10",
+      "document_id": "te-language-resources",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "multi_condition",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "bfea5887ddd1d0dae6ea880710973ec6d1681e679d4b7b2f249d995619652da9",
+          "score": 12.04428577265927,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "b2620dba0bf7bc0030b433175e1791dfe97dab9af545f66d912023bce1b3bf08",
+          "score": 8.681737508968485,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3d4f4e6402aec25e07e2f852681166c5682108cbe64342acb2f16fb17850d985",
+          "score": 7.553897388714123,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f5619549d725754a5e95834112540bcabd53fa29a7fd4928c7c66b1a57fcd7de",
+          "score": 7.487200703610388,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "ce858853a2f1879b74aac33213403d08e9be651223de184d733ba0ac331136a3",
+          "score": 7.1482747784008565,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f1fea761b2a8c1efea1ab1f71765851aebdd767f51ed22b0586b8804122bf0e5",
+          "score": 6.741516309390659,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9b50f6741380adf40b70db04990256223aadceb679948d8528f7290f043bf535",
+          "score": 5.6306258379093235,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "40cc50a7c8d035f344600ff0117cb7f7c0731cbb9946f4cdcab36c6c5c9195f3",
+          "score": 5.04634509054199,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "70003922801ca19c892f0f60652df55ec0f386ed9288703b40a0066de9e4a41d",
+          "score": 4.572391315705808,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79",
+          "score": 4.304672354999646,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "bfea5887ddd1d0dae6ea880710973ec6d1681e679d4b7b2f249d995619652da9",
+        "b2620dba0bf7bc0030b433175e1791dfe97dab9af545f66d912023bce1b3bf08",
+        "3d4f4e6402aec25e07e2f852681166c5682108cbe64342acb2f16fb17850d985"
+      ],
+      "latency_ms": 4.2542999144643545,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-lang-q11",
+      "document_id": "te-language-resources",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "unanswerable",
+      "category": "no_evidence",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79",
+          "score": 2.4520627660616925,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f5619549d725754a5e95834112540bcabd53fa29a7fd4928c7c66b1a57fcd7de",
+          "score": 2.436508246584812,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "40cc50a7c8d035f344600ff0117cb7f7c0731cbb9946f4cdcab36c6c5c9195f3",
+          "score": 2.4259272751089624,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "b2620dba0bf7bc0030b433175e1791dfe97dab9af545f66d912023bce1b3bf08",
+          "score": 1.949572982377425,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "bfea5887ddd1d0dae6ea880710973ec6d1681e679d4b7b2f249d995619652da9",
+          "score": 1.6074727632262953,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f1fea761b2a8c1efea1ab1f71765851aebdd767f51ed22b0586b8804122bf0e5",
+          "score": 1.5585367330883844,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0e4fe4243dc894518de298c630c61686f71008dbc7f00b5b932039fff045fe17",
+          "score": 0.4598628603367513,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e29107af2c7a30bf00fd7ec9a8130c4563dea3d8326ea8c373f04a2e934d4845",
+          "score": 0.4185428207413862,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "af57ec6fffd5048a8ec9d119516c667214402d4094c68d59e5572d3bac876834",
+          "score": 0.41852840855096246,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3d4f4e6402aec25e07e2f852681166c5682108cbe64342acb2f16fb17850d985",
+          "score": 0.41581873305077843,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79",
+        "f5619549d725754a5e95834112540bcabd53fa29a7fd4928c7c66b1a57fcd7de",
+        "40cc50a7c8d035f344600ff0117cb7f7c0731cbb9946f4cdcab36c6c5c9195f3"
+      ],
+      "latency_ms": 3.6896001547574997,
+      "metrics": {
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "empty_accuracy": 0.0
+      }
+    },
+    {
+      "query_id": "te-lang-q12",
+      "document_id": "te-language-resources",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "unanswerable",
+      "category": "no_evidence",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "f1fea761b2a8c1efea1ab1f71765851aebdd767f51ed22b0586b8804122bf0e5",
+          "score": 4.331405652004575,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "81247b64522e0d2c7849a0d64d78f0660eebb9f75fbbe2fdfb67fa6617ff603c",
+          "score": 3.501648348349956,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79",
+          "score": 3.0703162957508563,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "70003922801ca19c892f0f60652df55ec0f386ed9288703b40a0066de9e4a41d",
+          "score": 3.01808708819274,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "b2620dba0bf7bc0030b433175e1791dfe97dab9af545f66d912023bce1b3bf08",
+          "score": 2.5993645811329467,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f5619549d725754a5e95834112540bcabd53fa29a7fd4928c7c66b1a57fcd7de",
+          "score": 2.436508246584812,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "bfea5887ddd1d0dae6ea880710973ec6d1681e679d4b7b2f249d995619652da9",
+          "score": 1.6074727632262953,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "71c6c9e680cdb0a61ad77b97cd27260f2dcb4768361fc7a96fd633c1f414fbfd",
+          "score": 1.5285538529090545,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "ce858853a2f1879b74aac33213403d08e9be651223de184d733ba0ac331136a3",
+          "score": 1.452738860643275,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9b50f6741380adf40b70db04990256223aadceb679948d8528f7290f043bf535",
+          "score": 1.2462118090820464,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "f1fea761b2a8c1efea1ab1f71765851aebdd767f51ed22b0586b8804122bf0e5",
+        "81247b64522e0d2c7849a0d64d78f0660eebb9f75fbbe2fdfb67fa6617ff603c",
+        "08486358ee43c259a12e43cd0c5cd4943874ce8fda30463918f7c0bcf1b49c79"
+      ],
+      "latency_ms": 3.68599989451468,
+      "metrics": {
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "empty_accuracy": 0.0
+      }
+    },
+    {
+      "query_id": "te-teach-q01",
+      "document_id": "te-teacher-sustainability",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "table_evidence",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "7d2cc5dda910827ab490b579b2b12b4db9f53f2b5cc931382397f92d890617a5",
+          "score": 11.279075578261454,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+          "score": 9.48670332628794,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f16f50772863be6c34c44c0c3931fce14577e28b39b17362e172dcfe6255dc7f",
+          "score": 8.435147862816493,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0ed39c3ee03e738bf4105f72444986c966b30702b09aa2e1a849c5e5c6fd3711",
+          "score": 6.608091881848388,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "dd6e9a8eb5a2934e77efb571fabaaa3f18d08c4b250d9dfef6fc8bb1f06255f1",
+          "score": 5.914169130037493,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0b4e606a3d7a40e5a18483128e5bd5d3cc1993d26f4030818294ff68c8c96ea1",
+          "score": 5.731337785121094,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3bc37f73cfcb5a32562b02101ca2082c1a50fa1f9979f7265cefb66581873f23",
+          "score": 5.296887873378248,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e916ad3841efc9f944b80aa574b31701bc3df7bb1a33a8fcc166d094797b23c1",
+          "score": 5.078661475890866,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c44d1f57ec8ea6d6da5bf95680b98f64c628027de3a99f02f970595002e9d051",
+          "score": 4.080364660942725,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 3.071129708946897,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "7d2cc5dda910827ab490b579b2b12b4db9f53f2b5cc931382397f92d890617a5",
+        "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+        "f16f50772863be6c34c44c0c3931fce14577e28b39b17362e172dcfe6255dc7f"
+      ],
+      "latency_ms": 4.082300001755357,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q02",
+      "document_id": "te-teacher-sustainability",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "e916ad3841efc9f944b80aa574b31701bc3df7bb1a33a8fcc166d094797b23c1",
+          "score": 10.802986643194714,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c77ddce41d4732ed6f0aca9a3fd25cb6b34b7317c6eb33a42ebfe35e39564599",
+          "score": 8.034120879676609,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 6.525896485118421,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "1c75830c4004736d908153cbf976af724d31a9fd86d19189aa6867644e6d076d",
+          "score": 5.1101439237062865,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c44d1f57ec8ea6d6da5bf95680b98f64c628027de3a99f02f970595002e9d051",
+          "score": 4.938185608234882,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0ed39c3ee03e738bf4105f72444986c966b30702b09aa2e1a849c5e5c6fd3711",
+          "score": 4.871314251895824,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "dd6e9a8eb5a2934e77efb571fabaaa3f18d08c4b250d9dfef6fc8bb1f06255f1",
+          "score": 3.9846965125422695,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "09cfa855b4263f5d60366ce3683df8a66d24869d77d451329bcb84c39498a50b",
+          "score": 3.668263459628197,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c433ccc5013df71641493f36fb46b9cbe7cdfd3bc293eeaff69f2458fb8cf163",
+          "score": 3.3052963928240633,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f16f50772863be6c34c44c0c3931fce14577e28b39b17362e172dcfe6255dc7f",
+          "score": 3.0886279373752643,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "e916ad3841efc9f944b80aa574b31701bc3df7bb1a33a8fcc166d094797b23c1",
+        "c77ddce41d4732ed6f0aca9a3fd25cb6b34b7317c6eb33a42ebfe35e39564599",
+        "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24"
+      ],
+      "latency_ms": 4.053300013765693,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q03",
+      "document_id": "te-teacher-sustainability",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "39a1fff4e231cc2e7ba9a901e17296be5e9a0fca2fa15a3b8d981a913a209693",
+          "score": 14.776194943239098,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 9.752601902732133,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e53d43a3d0a3a1e18edb549668de0ba89569b8b7c3800c7444bebec36e38f5d2",
+          "score": 7.964305552425918,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9a0e51e5300458ff821a4900d5924b73e1ba2aec6c6bfb7db00f1d8300955da2",
+          "score": 6.545012857534177,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "dd6e9a8eb5a2934e77efb571fabaaa3f18d08c4b250d9dfef6fc8bb1f06255f1",
+          "score": 5.360111829400307,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c77ddce41d4732ed6f0aca9a3fd25cb6b34b7317c6eb33a42ebfe35e39564599",
+          "score": 5.193685045951685,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+          "score": 5.043902337125249,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c44d1f57ec8ea6d6da5bf95680b98f64c628027de3a99f02f970595002e9d051",
+          "score": 4.7278402949304645,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c433ccc5013df71641493f36fb46b9cbe7cdfd3bc293eeaff69f2458fb8cf163",
+          "score": 4.008023754242254,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0ed39c3ee03e738bf4105f72444986c966b30702b09aa2e1a849c5e5c6fd3711",
+          "score": 3.8053829030270183,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "39a1fff4e231cc2e7ba9a901e17296be5e9a0fca2fa15a3b8d981a913a209693",
+        "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+        "e53d43a3d0a3a1e18edb549668de0ba89569b8b7c3800c7444bebec36e38f5d2"
+      ],
+      "latency_ms": 3.59590002335608,
+      "metrics": {
+        "recall": 0.75,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q04",
+      "document_id": "te-teacher-sustainability",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "semantic_paraphrase",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "3bc37f73cfcb5a32562b02101ca2082c1a50fa1f9979f7265cefb66581873f23",
+          "score": 21.024265827384333,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9ed8dcaa1109a29b29eace522f2325be29c446c94bbdc5e9b4d9f2ff6b36eed8",
+          "score": 9.310428305534835,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c77ddce41d4732ed6f0aca9a3fd25cb6b34b7317c6eb33a42ebfe35e39564599",
+          "score": 8.67254702622714,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0b4e606a3d7a40e5a18483128e5bd5d3cc1993d26f4030818294ff68c8c96ea1",
+          "score": 8.35059471780282,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 7.842181661991698,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f16f50772863be6c34c44c0c3931fce14577e28b39b17362e172dcfe6255dc7f",
+          "score": 6.630402725154084,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "09cfa855b4263f5d60366ce3683df8a66d24869d77d451329bcb84c39498a50b",
+          "score": 5.970460265675527,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c44d1f57ec8ea6d6da5bf95680b98f64c628027de3a99f02f970595002e9d051",
+          "score": 5.801654173011423,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "be52b6c1fcb98cd62ddfde36eabfc55b4dfcb13d6b1c62a7e774c09d71dafe53",
+          "score": 5.388970266972535,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0ed39c3ee03e738bf4105f72444986c966b30702b09aa2e1a849c5e5c6fd3711",
+          "score": 5.024306647873896,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "3bc37f73cfcb5a32562b02101ca2082c1a50fa1f9979f7265cefb66581873f23",
+        "9ed8dcaa1109a29b29eace522f2325be29c446c94bbdc5e9b4d9f2ff6b36eed8",
+        "c77ddce41d4732ed6f0aca9a3fd25cb6b34b7317c6eb33a42ebfe35e39564599"
+      ],
+      "latency_ms": 3.5381000488996506,
+      "metrics": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.8262346571285599,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q05",
+      "document_id": "te-teacher-sustainability",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "semantic_paraphrase",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "1c75830c4004736d908153cbf976af724d31a9fd86d19189aa6867644e6d076d",
+          "score": 12.870275449591945,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e53d43a3d0a3a1e18edb549668de0ba89569b8b7c3800c7444bebec36e38f5d2",
+          "score": 12.168083862096774,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 10.7086985616294,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "a0c1ed4c1e86e5b71809d690a4a140c4a7d8eca723a02f43b9b80800cea9becc",
+          "score": 8.707119918865658,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0b4e606a3d7a40e5a18483128e5bd5d3cc1993d26f4030818294ff68c8c96ea1",
+          "score": 6.16175238897802,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "39a1fff4e231cc2e7ba9a901e17296be5e9a0fca2fa15a3b8d981a913a209693",
+          "score": 5.041095916949553,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9ed8dcaa1109a29b29eace522f2325be29c446c94bbdc5e9b4d9f2ff6b36eed8",
+          "score": 4.803168626448923,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3bc37f73cfcb5a32562b02101ca2082c1a50fa1f9979f7265cefb66581873f23",
+          "score": 4.529342955206313,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "dd6e9a8eb5a2934e77efb571fabaaa3f18d08c4b250d9dfef6fc8bb1f06255f1",
+          "score": 3.819406189531467,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9a0e51e5300458ff821a4900d5924b73e1ba2aec6c6bfb7db00f1d8300955da2",
+          "score": 3.3292715851200523,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "1c75830c4004736d908153cbf976af724d31a9fd86d19189aa6867644e6d076d",
+        "e53d43a3d0a3a1e18edb549668de0ba89569b8b7c3800c7444bebec36e38f5d2",
+        "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24"
+      ],
+      "latency_ms": 3.5896000918000937,
+      "metrics": {
+        "recall": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9072836011519267,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q06",
+      "document_id": "te-teacher-sustainability",
+      "language": "en",
+      "document_language": "te",
+      "language_pair": "en->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "semantic_paraphrase",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+          "score": 4.927605879716273,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9a0e51e5300458ff821a4900d5924b73e1ba2aec6c6bfb7db00f1d8300955da2",
+          "score": 1.408998411026145,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 1.3872177951766427,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c433ccc5013df71641493f36fb46b9cbe7cdfd3bc293eeaff69f2458fb8cf163",
+          "score": 1.1206799326519203,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0b4e606a3d7a40e5a18483128e5bd5d3cc1993d26f4030818294ff68c8c96ea1",
+          "score": 1.0880689230643588,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "09cfa855b4263f5d60366ce3683df8a66d24869d77d451329bcb84c39498a50b",
+          "score": 1.0353452229136737,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9ed8dcaa1109a29b29eace522f2325be29c446c94bbdc5e9b4d9f2ff6b36eed8",
+          "score": 0.9662301962404991,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+        "9a0e51e5300458ff821a4900d5924b73e1ba2aec6c6bfb7db00f1d8300955da2",
+        "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24"
+      ],
+      "latency_ms": 3.927800105884671,
+      "metrics": {
+        "recall": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.09271639884807328,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 7,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q07",
+      "document_id": "te-teacher-sustainability",
+      "language": "en",
+      "document_language": "te",
+      "language_pair": "en->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+          "score": 13.62788875375232,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c433ccc5013df71641493f36fb46b9cbe7cdfd3bc293eeaff69f2458fb8cf163",
+          "score": 2.2647628536293194,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9a0e51e5300458ff821a4900d5924b73e1ba2aec6c6bfb7db00f1d8300955da2",
+          "score": 2.077826696887082,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c44d1f57ec8ea6d6da5bf95680b98f64c628027de3a99f02f970595002e9d051",
+          "score": 1.4790277845058395,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 1.446690893850324,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+        "c433ccc5013df71641493f36fb46b9cbe7cdfd3bc293eeaff69f2458fb8cf163",
+        "9a0e51e5300458ff821a4900d5924b73e1ba2aec6c6bfb7db00f1d8300955da2"
+      ],
+      "latency_ms": 3.711200086399913,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 5,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q08",
+      "document_id": "te-teacher-sustainability",
+      "language": "hi",
+      "document_language": "te",
+      "language_pair": "hi->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "table_evidence",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+          "score": 5.893007344299263,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9a0e51e5300458ff821a4900d5924b73e1ba2aec6c6bfb7db00f1d8300955da2",
+          "score": 1.408998411026145,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 1.3872177951766427,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c433ccc5013df71641493f36fb46b9cbe7cdfd3bc293eeaff69f2458fb8cf163",
+          "score": 1.1206799326519203,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0b4e606a3d7a40e5a18483128e5bd5d3cc1993d26f4030818294ff68c8c96ea1",
+          "score": 1.0880689230643588,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "09cfa855b4263f5d60366ce3683df8a66d24869d77d451329bcb84c39498a50b",
+          "score": 1.0353452229136737,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9ed8dcaa1109a29b29eace522f2325be29c446c94bbdc5e9b4d9f2ff6b36eed8",
+          "score": 0.9662301962404991,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+        "9a0e51e5300458ff821a4900d5924b73e1ba2aec6c6bfb7db00f1d8300955da2",
+        "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24"
+      ],
+      "latency_ms": 3.5149999894201756,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 7,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q09",
+      "document_id": "te-teacher-sustainability",
+      "language": "mixed",
+      "document_language": "te",
+      "language_pair": "mixed->te",
+      "language_components": [
+        "te",
+        "en"
+      ],
+      "answerability": "answerable",
+      "category": "terminology_mismatch",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+          "score": 3.207820672823933,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "dd6e9a8eb5a2934e77efb571fabaaa3f18d08c4b250d9dfef6fc8bb1f06255f1",
+          "score": 2.6132170992391313,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "be52b6c1fcb98cd62ddfde36eabfc55b4dfcb13d6b1c62a7e774c09d71dafe53",
+          "score": 2.603052505775042,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "1c75830c4004736d908153cbf976af724d31a9fd86d19189aa6867644e6d076d",
+          "score": 1.9684450494631252,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e53d43a3d0a3a1e18edb549668de0ba89569b8b7c3800c7444bebec36e38f5d2",
+          "score": 1.7815210135709638,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c77ddce41d4732ed6f0aca9a3fd25cb6b34b7317c6eb33a42ebfe35e39564599",
+          "score": 1.756435527003489,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e916ad3841efc9f944b80aa574b31701bc3df7bb1a33a8fcc166d094797b23c1",
+          "score": 1.4258655498608908,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c44d1f57ec8ea6d6da5bf95680b98f64c628027de3a99f02f970595002e9d051",
+          "score": 1.2920056866381866,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9a0e51e5300458ff821a4900d5924b73e1ba2aec6c6bfb7db00f1d8300955da2",
+          "score": 1.2920056866381866,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 1.2637577746971123,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+        "dd6e9a8eb5a2934e77efb571fabaaa3f18d08c4b250d9dfef6fc8bb1f06255f1",
+        "be52b6c1fcb98cd62ddfde36eabfc55b4dfcb13d6b1c62a7e774c09d71dafe53"
+      ],
+      "latency_ms": 3.495199838653207,
+      "metrics": {
+        "recall": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.7262287617954056,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q10",
+      "document_id": "te-teacher-sustainability",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "answerable",
+      "category": "multi_condition",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "3bc37f73cfcb5a32562b02101ca2082c1a50fa1f9979f7265cefb66581873f23",
+          "score": 13.537804456803062,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 8.654373088476367,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0b4e606a3d7a40e5a18483128e5bd5d3cc1993d26f4030818294ff68c8c96ea1",
+          "score": 8.326483595026396,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e53d43a3d0a3a1e18edb549668de0ba89569b8b7c3800c7444bebec36e38f5d2",
+          "score": 7.364089418943522,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "39a1fff4e231cc2e7ba9a901e17296be5e9a0fca2fa15a3b8d981a913a209693",
+          "score": 6.663834184866211,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "a0c1ed4c1e86e5b71809d690a4a140c4a7d8eca723a02f43b9b80800cea9becc",
+          "score": 6.438394970348096,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "dd6e9a8eb5a2934e77efb571fabaaa3f18d08c4b250d9dfef6fc8bb1f06255f1",
+          "score": 6.210897531057549,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "be52b6c1fcb98cd62ddfde36eabfc55b4dfcb13d6b1c62a7e774c09d71dafe53",
+          "score": 6.210019878189938,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "c77ddce41d4732ed6f0aca9a3fd25cb6b34b7317c6eb33a42ebfe35e39564599",
+          "score": 6.202959842776717,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "1c75830c4004736d908153cbf976af724d31a9fd86d19189aa6867644e6d076d",
+          "score": 6.027701064583041,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "3bc37f73cfcb5a32562b02101ca2082c1a50fa1f9979f7265cefb66581873f23",
+        "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+        "0b4e606a3d7a40e5a18483128e5bd5d3cc1993d26f4030818294ff68c8c96ea1"
+      ],
+      "latency_ms": 4.501899937167764,
+      "metrics": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.25,
+        "ndcg": 0.0,
+        "hit_rate": 0.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3
+      }
+    },
+    {
+      "query_id": "te-teach-q11",
+      "document_id": "te-teacher-sustainability",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "unanswerable",
+      "category": "no_evidence",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 3.941353408923821,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3bc37f73cfcb5a32562b02101ca2082c1a50fa1f9979f7265cefb66581873f23",
+          "score": 1.8677158470016215,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "39a1fff4e231cc2e7ba9a901e17296be5e9a0fca2fa15a3b8d981a913a209693",
+          "score": 1.8408022837900244,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "7d2cc5dda910827ab490b579b2b12b4db9f53f2b5cc931382397f92d890617a5",
+          "score": 1.562369070782245,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "bf34c5880d006d72a9782cd53b632e57700866875d2364b528d385ca49467e9a",
+          "score": 1.4106326454353963,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e916ad3841efc9f944b80aa574b31701bc3df7bb1a33a8fcc166d094797b23c1",
+          "score": 1.2540429767009376,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0b4e606a3d7a40e5a18483128e5bd5d3cc1993d26f4030818294ff68c8c96ea1",
+          "score": 1.2327561040017416,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "dd6e9a8eb5a2934e77efb571fabaaa3f18d08c4b250d9dfef6fc8bb1f06255f1",
+          "score": 1.1491569279499552,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+        "3bc37f73cfcb5a32562b02101ca2082c1a50fa1f9979f7265cefb66581873f23",
+        "39a1fff4e231cc2e7ba9a901e17296be5e9a0fca2fa15a3b8d981a913a209693"
+      ],
+      "latency_ms": 4.402499878779054,
+      "metrics": {
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 8,
+        "top_k_returned_count": 3,
+        "empty_accuracy": 0.0
+      }
+    },
+    {
+      "query_id": "te-teach-q12",
+      "document_id": "te-teacher-sustainability",
+      "language": "te",
+      "document_language": "te",
+      "language_pair": "te->te",
+      "language_components": null,
+      "answerability": "unanswerable",
+      "category": "no_evidence",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "1c75830c4004736d908153cbf976af724d31a9fd86d19189aa6867644e6d076d",
+          "score": 3.86189338465411,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+          "score": 2.4954089742032615,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "9ed8dcaa1109a29b29eace522f2325be29c446c94bbdc5e9b4d9f2ff6b36eed8",
+          "score": 2.0666574696403774,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3bc37f73cfcb5a32562b02101ca2082c1a50fa1f9979f7265cefb66581873f23",
+          "score": 1.997807876988025,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "39a1fff4e231cc2e7ba9a901e17296be5e9a0fca2fa15a3b8d981a913a209693",
+          "score": 1.9661524740522234,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "a0c1ed4c1e86e5b71809d690a4a140c4a7d8eca723a02f43b9b80800cea9becc",
+          "score": 0.1405879467054338,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "dd6e9a8eb5a2934e77efb571fabaaa3f18d08c4b250d9dfef6fc8bb1f06255f1",
+          "score": 0.13855370959012286,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "be52b6c1fcb98cd62ddfde36eabfc55b4dfcb13d6b1c62a7e774c09d71dafe53",
+          "score": 0.13646975882702028,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "e53d43a3d0a3a1e18edb549668de0ba89569b8b7c3800c7444bebec36e38f5d2",
+          "score": 0.13599476950873723,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0b4e606a3d7a40e5a18483128e5bd5d3cc1993d26f4030818294ff68c8c96ea1",
+          "score": 0.13301450306323384,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "1c75830c4004736d908153cbf976af724d31a9fd86d19189aa6867644e6d076d",
+        "f980aad61d45b7c83733c326ec60d56b406b98f6c61c0ef51c10d2d78b4e9d24",
+        "9ed8dcaa1109a29b29eace522f2325be29c446c94bbdc5e9b4d9f2ff6b36eed8"
+      ],
+      "latency_ms": 3.5472000017762184,
+      "metrics": {
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "empty_accuracy": 0.0
+      }
+    }
+  ],
+  "summary": {
+    "bm25": {
+      "answerability:answerable": {
+        "queries": 20,
+        "answerable": 20,
+        "unanswerable": 0,
+        "recall": 0.8041666666666667,
+        "precision": 0.41666666666666663,
+        "mrr": 0.8458333333333333,
+        "ndcg": 0.7814426540192781,
+        "hit_rate": 0.95,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 8.45,
+        "top_k_returned_count": 2.9,
+        "latency_ms_mean": 4.071759979706258
+      },
+      "answerability:unanswerable": {
+        "queries": 4,
+        "answerable": 0,
+        "unanswerable": 4,
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 9.5,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.831324982456863
+      },
+      "category:multi_condition": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "mrr": 0.625,
+        "ndcg": 0.5,
+        "hit_rate": 0.5,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.378099925816059
+      },
+      "category:multi_condition/answerability:answerable": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "mrr": 0.625,
+        "ndcg": 0.5,
+        "hit_rate": 0.5,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.378099925816059
+      },
+      "category:no_evidence": {
+        "queries": 4,
+        "answerable": 0,
+        "unanswerable": 4,
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 9.5,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.831324982456863
+      },
+      "category:no_evidence/answerability:unanswerable": {
+        "queries": 4,
+        "answerable": 0,
+        "unanswerable": 4,
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 9.5,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.831324982456863
+      },
+      "category:reference_keyword": {
+        "queries": 8,
+        "answerable": 8,
+        "unanswerable": 0,
+        "recall": 0.96875,
+        "precision": 0.4583333333333333,
+        "mrr": 0.9166666666666666,
+        "ndcg": 0.9274650986435234,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 7.5,
+        "top_k_returned_count": 2.75,
+        "latency_ms_mean": 4.1484500106889755
+      },
+      "category:reference_keyword/answerability:answerable": {
+        "queries": 8,
+        "answerable": 8,
+        "unanswerable": 0,
+        "recall": 0.96875,
+        "precision": 0.4583333333333333,
+        "mrr": 0.9166666666666666,
+        "ndcg": 0.9274650986435234,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 7.5,
+        "top_k_returned_count": 2.75,
+        "latency_ms_mean": 4.1484500106889755
+      },
+      "category:semantic_paraphrase": {
+        "queries": 6,
+        "answerable": 6,
+        "unanswerable": 0,
+        "recall": 0.6666666666666666,
+        "precision": 0.4444444444444444,
+        "mrr": 0.8888888888888888,
+        "ndcg": 0.7035073370498426,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 8.666666666666666,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.958333322467903
+      },
+      "category:semantic_paraphrase/answerability:answerable": {
+        "queries": 6,
+        "answerable": 6,
+        "unanswerable": 0,
+        "recall": 0.6666666666666666,
+        "precision": 0.4444444444444444,
+        "mrr": 0.8888888888888888,
+        "ndcg": 0.7035073370498426,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 8.666666666666666,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.958333322467903
+      },
+      "category:table_evidence": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 0.75,
+        "ndcg": 0.8154648767857287,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 8.5,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.798649995587766
+      },
+      "category:table_evidence/answerability:answerable": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 0.75,
+        "ndcg": 0.8154648767857287,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 8.5,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.798649995587766
+      },
+      "category:terminology_mismatch": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 0.6666666666666666,
+        "precision": 0.3333333333333333,
+        "mrr": 0.75,
+        "ndcg": 0.6785792576834315,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.072049865499139
+      },
+      "category:terminology_mismatch/answerability:answerable": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 0.6666666666666666,
+        "precision": 0.3333333333333333,
+        "mrr": 0.75,
+        "ndcg": 0.6785792576834315,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.072049865499139
+      },
+      "document_language:te": {
+        "queries": 24,
+        "answerable": 20,
+        "unanswerable": 4,
+        "recall": 0.8041666666666667,
+        "precision": 0.41666666666666663,
+        "mrr": 0.8458333333333333,
+        "ndcg": 0.7814426540192781,
+        "hit_rate": 0.95,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": 1.0,
+        "returned_count": 8.625,
+        "top_k_returned_count": 2.9166666666666665,
+        "latency_ms_mean": 4.031687480164692
+      },
+      "document_language:te/answerability:answerable": {
+        "queries": 20,
+        "answerable": 20,
+        "unanswerable": 0,
+        "recall": 0.8041666666666667,
+        "precision": 0.41666666666666663,
+        "mrr": 0.8458333333333333,
+        "ndcg": 0.7814426540192781,
+        "hit_rate": 0.95,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 8.45,
+        "top_k_returned_count": 2.9,
+        "latency_ms_mean": 4.071759979706258
+      },
+      "document_language:te/answerability:unanswerable": {
+        "queries": 4,
+        "answerable": 0,
+        "unanswerable": 4,
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 9.5,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.831324982456863
+      },
+      "language:en": {
+        "queries": 4,
+        "answerable": 4,
+        "unanswerable": 0,
+        "recall": 0.8333333333333334,
+        "precision": 0.3333333333333333,
+        "mrr": 0.6666666666666666,
+        "ndcg": 0.6481790997120184,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 5.25,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.8712750538252294
+      },
+      "language:en/answerability:answerable": {
+        "queries": 4,
+        "answerable": 4,
+        "unanswerable": 0,
+        "recall": 0.8333333333333334,
+        "precision": 0.3333333333333333,
+        "mrr": 0.6666666666666666,
+        "ndcg": 0.6481790997120184,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 5.25,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.8712750538252294
+      },
+      "language:hi": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 4,
+        "top_k_returned_count": 2,
+        "latency_ms_mean": 3.5988499876111746
+      },
+      "language:hi/answerability:answerable": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 4,
+        "top_k_returned_count": 2,
+        "latency_ms_mean": 3.5988499876111746
+      },
+      "language:mixed": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 0.6666666666666666,
+        "precision": 0.3333333333333333,
+        "mrr": 0.75,
+        "ndcg": 0.6785792576834315,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.072049865499139
+      },
+      "language:mixed/answerability:answerable": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 0.6666666666666666,
+        "precision": 0.3333333333333333,
+        "mrr": 0.75,
+        "ndcg": 0.6785792576834315,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.072049865499139
+      },
+      "language:te": {
+        "queries": 16,
+        "answerable": 12,
+        "unanswerable": 4,
+        "recall": 0.7847222222222222,
+        "precision": 0.4722222222222222,
+        "mrr": 0.8958333333333334,
+        "ndcg": 0.8065815138475523,
+        "hit_rate": 0.9166666666666666,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": 1.0,
+        "returned_count": 9.875,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.120849975151941
+      },
+      "language:te/answerability:answerable": {
+        "queries": 12,
+        "answerable": 12,
+        "unanswerable": 0,
+        "recall": 0.7847222222222222,
+        "precision": 0.4722222222222222,
+        "mrr": 0.8958333333333334,
+        "ndcg": 0.8065815138475523,
+        "hit_rate": 0.9166666666666666,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.217358306050301
+      },
+      "language:te/answerability:unanswerable": {
+        "queries": 4,
+        "answerable": 0,
+        "unanswerable": 4,
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 9.5,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.831324982456863
+      },
+      "language_pair:en->te": {
+        "queries": 4,
+        "answerable": 4,
+        "unanswerable": 0,
+        "recall": 0.8333333333333334,
+        "precision": 0.3333333333333333,
+        "mrr": 0.6666666666666666,
+        "ndcg": 0.6481790997120184,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 5.25,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.8712750538252294
+      },
+      "language_pair:en->te/answerability:answerable": {
+        "queries": 4,
+        "answerable": 4,
+        "unanswerable": 0,
+        "recall": 0.8333333333333334,
+        "precision": 0.3333333333333333,
+        "mrr": 0.6666666666666666,
+        "ndcg": 0.6481790997120184,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 5.25,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.8712750538252294
+      },
+      "language_pair:hi->te": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 4,
+        "top_k_returned_count": 2,
+        "latency_ms_mean": 3.5988499876111746
+      },
+      "language_pair:hi->te/answerability:answerable": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 4,
+        "top_k_returned_count": 2,
+        "latency_ms_mean": 3.5988499876111746
+      },
+      "language_pair:mixed->te": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 0.6666666666666666,
+        "precision": 0.3333333333333333,
+        "mrr": 0.75,
+        "ndcg": 0.6785792576834315,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.072049865499139
+      },
+      "language_pair:mixed->te/answerability:answerable": {
+        "queries": 2,
+        "answerable": 2,
+        "unanswerable": 0,
+        "recall": 0.6666666666666666,
+        "precision": 0.3333333333333333,
+        "mrr": 0.75,
+        "ndcg": 0.6785792576834315,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.072049865499139
+      },
+      "language_pair:te->te": {
+        "queries": 16,
+        "answerable": 12,
+        "unanswerable": 4,
+        "recall": 0.7847222222222222,
+        "precision": 0.4722222222222222,
+        "mrr": 0.8958333333333334,
+        "ndcg": 0.8065815138475523,
+        "hit_rate": 0.9166666666666666,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": 1.0,
+        "returned_count": 9.875,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.120849975151941
+      },
+      "language_pair:te->te/answerability:answerable": {
+        "queries": 12,
+        "answerable": 12,
+        "unanswerable": 0,
+        "recall": 0.7847222222222222,
+        "precision": 0.4722222222222222,
+        "mrr": 0.8958333333333334,
+        "ndcg": 0.8065815138475523,
+        "hit_rate": 0.9166666666666666,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 10,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 4.217358306050301
+      },
+      "language_pair:te->te/answerability:unanswerable": {
+        "queries": 4,
+        "answerable": 0,
+        "unanswerable": 4,
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 9.5,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.831324982456863
+      },
+      "overall": {
+        "queries": 24,
+        "answerable": 20,
+        "unanswerable": 4,
+        "recall": 0.8041666666666667,
+        "precision": 0.41666666666666663,
+        "mrr": 0.8458333333333333,
+        "ndcg": 0.7814426540192781,
+        "hit_rate": 0.95,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": 1.0,
+        "returned_count": 8.625,
+        "top_k_returned_count": 2.9166666666666665,
+        "latency_ms_mean": 4.031687480164692
+      },
+      "overall/answerability:answerable": {
+        "queries": 20,
+        "answerable": 20,
+        "unanswerable": 0,
+        "recall": 0.8041666666666667,
+        "precision": 0.41666666666666663,
+        "mrr": 0.8458333333333333,
+        "ndcg": 0.7814426540192781,
+        "hit_rate": 0.95,
+        "empty_accuracy": null,
+        "answerable_empty_rate": 0.0,
+        "nonempty_rate": null,
+        "returned_count": 8.45,
+        "top_k_returned_count": 2.9,
+        "latency_ms_mean": 4.071759979706258
+      },
+      "overall/answerability:unanswerable": {
+        "queries": 4,
+        "answerable": 0,
+        "unanswerable": 4,
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "ndcg": null,
+        "hit_rate": null,
+        "empty_accuracy": 0.0,
+        "answerable_empty_rate": null,
+        "nonempty_rate": 1.0,
+        "returned_count": 9.5,
+        "top_k_returned_count": 3,
+        "latency_ms_mean": 3.831324982456863
+      }
+    }
+  }
+}

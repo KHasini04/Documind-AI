@@ -1,0 +1,2309 @@
+{
+  "dataset_version": "multilingual-realistic-v1",
+  "dataset_sha256": "748b493fa67445e41135e487dfc975013457aac81acaf49dcc03af4762046ae4",
+  "evaluation_mode": "official",
+  "review_status_counts": {
+    "approved": 16,
+    "human_reviewed": 0,
+    "pending": 0,
+    "rejected": 0
+  },
+  "label_status": "approved",
+  "mode": "gemini_live_embeddings",
+  "methods": [
+    "dense",
+    "bm25",
+    "hybrid"
+  ],
+  "embedding_configuration": {
+    "provider": "gemini",
+    "model": "gemini-embedding-2",
+    "dimensions": 768,
+    "batch_size": 16,
+    "max_retries": 2,
+    "timeout_seconds": 30.0,
+    "distance": "cosine",
+    "document_format": "title: none | text: ...",
+    "query_format": "task: search result | query: ..."
+  },
+  "started_at": "2026-11-26T18:09:58.681511+00:00",
+  "completed_at": "2026-11-26T18:10:23.028113+00:00",
+  "pipeline_version": "benchmark-v1",
+  "database_backend": "isolated_sqlite",
+  "vector_backend": "temporary_chroma",
+  "dependency_versions": {
+    "google-genai": "2.34.0",
+    "chromadb": "1.5.9"
+  },
+  "corpus_sha256": {
+    "multilingual-realistic-v1-corpus.md": "900528bf9dc7096bcb089c4d26d3532b2de57adf6cc18af7c634d5846c7a35bd"
+  },
+  "k": 3,
+  "candidate_limit": 10,
+  "rrf_constant": 60,
+  "rows": [
+    {
+      "query_id": "academic-q01",
+      "document_id": "academic",
+      "language": "en",
+      "category": "reference_keyword",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 0.1816166639328003,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 0.3156263828277588,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "score": 0.42011332511901855,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "score": 0.44549036026000977,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1"
+      ],
+      "latency_ms": 496.64640007540584,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q01",
+      "document_id": "academic",
+      "language": "en",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 5.1564968443263846,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 0.8600846447952554,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "score": 0.6344201646546236,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617"
+      ],
+      "latency_ms": 5.978199886158109,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q01",
+      "document_id": "academic",
+      "language": "en",
+      "category": "reference_keyword",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 0.03278688524590164,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 0.03225806451612903,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "score": 0.03149801587301587,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "score": 0.015873015873015872,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617"
+      ],
+      "latency_ms": 489.83040009625256,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q02",
+      "document_id": "academic",
+      "language": "te",
+      "category": "semantic_paraphrase",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "score": 0.14645779132843018,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "score": 0.3236675262451172,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 0.36106812953948975,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 0.3764863610267639,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef"
+      ],
+      "latency_ms": 466.16099984385073,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q02",
+      "document_id": "academic",
+      "language": "te",
+      "category": "semantic_paraphrase",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [],
+      "final_chunk_ids": [],
+      "latency_ms": 3.962900023907423,
+      "metrics": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q02",
+      "document_id": "academic",
+      "language": "te",
+      "category": "semantic_paraphrase",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "score": 0.01639344262295082,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "score": 0.016129032258064516,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 0.015873015873015872,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef"
+      ],
+      "latency_ms": 453.9359000045806,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q03",
+      "document_id": "academic",
+      "language": "hi",
+      "category": "numerical_date",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "score": 0.2539820671081543,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "score": 0.3368440866470337,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 0.4404817819595337,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 0.4541260600090027,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef"
+      ],
+      "latency_ms": 480.3043999709189,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q03",
+      "document_id": "academic",
+      "language": "hi",
+      "category": "numerical_date",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [],
+      "final_chunk_ids": [],
+      "latency_ms": 0.649500172585249,
+      "metrics": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q03",
+      "document_id": "academic",
+      "language": "hi",
+      "category": "numerical_date",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "score": 0.01639344262295082,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "score": 0.016129032258064516,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 0.015873015873015872,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef"
+      ],
+      "latency_ms": 477.69999993033707,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q04",
+      "document_id": "academic",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 0.21634018421173096,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "score": 0.25059938430786133,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 0.3199526071548462,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "score": 0.3503051996231079,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b"
+      ],
+      "latency_ms": 543.9025999512523,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q04",
+      "document_id": "academic",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "score": 3.3240999432442275,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 2.7978526894753135,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 2.580253934385766,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b"
+      ],
+      "latency_ms": 1.873800065368414,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "academic-q04",
+      "document_id": "academic",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "score": 0.03252247488101534,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "score": 0.03252247488101534,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "score": 0.031746031746031744,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b"
+      ],
+      "latency_ms": 489.2280001658946,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "scholarship-q04",
+      "document_id": "scholarship",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "48b51c00b2353f64f7200462aa0a686dcb4c636c171e2408226251d17845bffe",
+          "score": 0.24824869632720947,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "df47eb3179ea3f9845ff850a9b1a7eb1a4af3c79b7887a1962b294c361cdf4cf",
+          "score": 0.2552213668823242,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "3c8aa198fbeee4bc64bfe4c2fea9db40a0392aeaf39fe0c5e2713d995d0f943d",
+          "score": 0.35546398162841797,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "dcdcf46c1f3cb310ddc8f3eed02604778baca2c33dcee93060ad19fbf3c36715",
+          "score": 0.37237071990966797,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "48b51c00b2353f64f7200462aa0a686dcb4c636c171e2408226251d17845bffe",
+        "df47eb3179ea3f9845ff850a9b1a7eb1a4af3c79b7887a1962b294c361cdf4cf",
+        "3c8aa198fbeee4bc64bfe4c2fea9db40a0392aeaf39fe0c5e2713d995d0f943d"
+      ],
+      "latency_ms": 463.18600000813603,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "scholarship-q04",
+      "document_id": "scholarship",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "df47eb3179ea3f9845ff850a9b1a7eb1a4af3c79b7887a1962b294c361cdf4cf",
+          "score": 2.0203536500381145,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "48b51c00b2353f64f7200462aa0a686dcb4c636c171e2408226251d17845bffe",
+          "score": 1.464600068544049,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3c8aa198fbeee4bc64bfe4c2fea9db40a0392aeaf39fe0c5e2713d995d0f943d",
+          "score": 1.021122970909615,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "df47eb3179ea3f9845ff850a9b1a7eb1a4af3c79b7887a1962b294c361cdf4cf",
+        "48b51c00b2353f64f7200462aa0a686dcb4c636c171e2408226251d17845bffe",
+        "3c8aa198fbeee4bc64bfe4c2fea9db40a0392aeaf39fe0c5e2713d995d0f943d"
+      ],
+      "latency_ms": 0.5946999881416559,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "scholarship-q04",
+      "document_id": "scholarship",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "48b51c00b2353f64f7200462aa0a686dcb4c636c171e2408226251d17845bffe",
+          "score": 0.03252247488101534,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "df47eb3179ea3f9845ff850a9b1a7eb1a4af3c79b7887a1962b294c361cdf4cf",
+          "score": 0.03252247488101534,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "3c8aa198fbeee4bc64bfe4c2fea9db40a0392aeaf39fe0c5e2713d995d0f943d",
+          "score": 0.031746031746031744,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "dcdcf46c1f3cb310ddc8f3eed02604778baca2c33dcee93060ad19fbf3c36715",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "48b51c00b2353f64f7200462aa0a686dcb4c636c171e2408226251d17845bffe",
+        "df47eb3179ea3f9845ff850a9b1a7eb1a4af3c79b7887a1962b294c361cdf4cf",
+        "3c8aa198fbeee4bc64bfe4c2fea9db40a0392aeaf39fe0c5e2713d995d0f943d"
+      ],
+      "latency_ms": 481.9708000868559,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "internship-q04",
+      "document_id": "internship",
+      "language": "te",
+      "category": "multi_condition",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "9e59563a6accce0512bdcb53e926e12ce5e1445fb9dc0bd72fe9e1d206418592",
+          "score": 0.30843818187713623,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "97b33d363e21e9a8da9b24a37d2a9da365f0a7516933019b11e406cf2cd59fd7",
+          "score": 0.323832631111145,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "31e4d1f5fc68e8d5937eb6fbc1066a9eeb18cc2997714ed9ae52c8ecbe76ad27",
+          "score": 0.3505135178565979,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "03bdd798390c3e029e34a95483bd13457c37e9ffb1dbd9d69fcd94ef47e8dfb3",
+          "score": 0.38568150997161865,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "9e59563a6accce0512bdcb53e926e12ce5e1445fb9dc0bd72fe9e1d206418592",
+        "97b33d363e21e9a8da9b24a37d2a9da365f0a7516933019b11e406cf2cd59fd7",
+        "31e4d1f5fc68e8d5937eb6fbc1066a9eeb18cc2997714ed9ae52c8ecbe76ad27"
+      ],
+      "latency_ms": 463.9647000003606,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.8213137146137828,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "internship-q04",
+      "document_id": "internship",
+      "language": "te",
+      "category": "multi_condition",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "9e59563a6accce0512bdcb53e926e12ce5e1445fb9dc0bd72fe9e1d206418592",
+          "score": 1.1140623888955872,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "9e59563a6accce0512bdcb53e926e12ce5e1445fb9dc0bd72fe9e1d206418592"
+      ],
+      "latency_ms": 3.8934999611228704,
+      "metrics": {
+        "recall": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.24207625393180188,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "internship-q04",
+      "document_id": "internship",
+      "language": "te",
+      "category": "multi_condition",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "9e59563a6accce0512bdcb53e926e12ce5e1445fb9dc0bd72fe9e1d206418592",
+          "score": 0.03278688524590164,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "97b33d363e21e9a8da9b24a37d2a9da365f0a7516933019b11e406cf2cd59fd7",
+          "score": 0.016129032258064516,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "31e4d1f5fc68e8d5937eb6fbc1066a9eeb18cc2997714ed9ae52c8ecbe76ad27",
+          "score": 0.015873015873015872,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "03bdd798390c3e029e34a95483bd13457c37e9ffb1dbd9d69fcd94ef47e8dfb3",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "9e59563a6accce0512bdcb53e926e12ce5e1445fb9dc0bd72fe9e1d206418592",
+        "97b33d363e21e9a8da9b24a37d2a9da365f0a7516933019b11e406cf2cd59fd7",
+        "31e4d1f5fc68e8d5937eb6fbc1066a9eeb18cc2997714ed9ae52c8ecbe76ad27"
+      ],
+      "latency_ms": 452.13799993507564,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.8213137146137828,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "research-q01",
+      "document_id": "research",
+      "language": "en",
+      "category": "reference_keyword",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "score": 0.20510613918304443,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+          "score": 0.2766878604888916,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "score": 0.3203132748603821,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5",
+          "score": 0.3502594232559204,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+        "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+        "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4"
+      ],
+      "latency_ms": 493.93110000528395,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "research-q01",
+      "document_id": "research",
+      "language": "en",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "score": 3.223007442919796,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "score": 2.0028133021911616,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5",
+          "score": 1.3661901889476717,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+          "score": 0.8387986063127475,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+        "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+        "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5"
+      ],
+      "latency_ms": 1.9042000640183687,
+      "metrics": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.8262346571285599,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "research-q01",
+      "document_id": "research",
+      "language": "en",
+      "category": "reference_keyword",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "score": 0.03278688524590164,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "score": 0.03200204813108039,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+          "score": 0.031754032258064516,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5",
+          "score": 0.03149801587301587,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+        "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+        "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd"
+      ],
+      "latency_ms": 461.1749998293817,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9639404333166532,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "research-q04",
+      "document_id": "research",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "score": 0.22858214378356934,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "score": 0.2591586112976074,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+          "score": 0.3411593437194824,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5",
+          "score": 0.375427782535553,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+        "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+        "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd"
+      ],
+      "latency_ms": 480.82510009407997,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "research-q04",
+      "document_id": "research",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "score": 4.638423729925937,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "score": 2.1486716286131973,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+        "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd"
+      ],
+      "latency_ms": 2.2842998150736094,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "research-q04",
+      "document_id": "research",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "score": 0.03278688524590164,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "score": 0.03225806451612903,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+          "score": 0.015873015873015872,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+        "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+        "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd"
+      ],
+      "latency_ms": 488.2031998131424,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "research-q05",
+      "document_id": "research",
+      "language": "en",
+      "category": "table_evidence",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+          "score": 0.16859543323516846,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "score": 0.30497437715530396,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5",
+          "score": 0.32978373765945435,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "score": 0.3328614830970764,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+        "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+        "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5"
+      ],
+      "latency_ms": 437.067000195384,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "research-q05",
+      "document_id": "research",
+      "language": "en",
+      "category": "table_evidence",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "score": 2.311361830152711,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "score": 2.2638590666607654,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5",
+          "score": 1.3661901889476717,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+          "score": 1.0822793352832845,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+        "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+        "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5"
+      ],
+      "latency_ms": 4.003100097179413,
+      "metrics": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.27541155237618664,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "research-q05",
+      "document_id": "research",
+      "language": "en",
+      "category": "table_evidence",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "score": 0.03252247488101534,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+          "score": 0.032018442622950824,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "score": 0.031754032258064516,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5",
+          "score": 0.031746031746031744,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+        "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+        "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4"
+      ],
+      "latency_ms": 450.86970017291605,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.7967075809905066,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "policy-q04",
+      "document_id": "policy",
+      "language": "te",
+      "category": "multi_condition",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+          "score": 0.23768138885498047,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "25c7f97566f80faf9cd46c1215fe1eb657939ec4e9c7fb14f6943bb9fd276883",
+          "score": 0.27541476488113403,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7",
+          "score": 0.28287768363952637,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "aff0ff63876313ee2b65b641c4e6d8a2d091c22983bb5c9cf2d081cd99cb23ba",
+          "score": 0.4021127223968506,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+        "25c7f97566f80faf9cd46c1215fe1eb657939ec4e9c7fb14f6943bb9fd276883",
+        "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7"
+      ],
+      "latency_ms": 468.92719995230436,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "policy-q04",
+      "document_id": "policy",
+      "language": "te",
+      "category": "multi_condition",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [],
+      "final_chunk_ids": [],
+      "latency_ms": 1.6856000293046236,
+      "metrics": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "policy-q04",
+      "document_id": "policy",
+      "language": "te",
+      "category": "multi_condition",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+          "score": 0.01639344262295082,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "25c7f97566f80faf9cd46c1215fe1eb657939ec4e9c7fb14f6943bb9fd276883",
+          "score": 0.016129032258064516,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7",
+          "score": 0.015873015873015872,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "aff0ff63876313ee2b65b641c4e6d8a2d091c22983bb5c9cf2d081cd99cb23ba",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+        "25c7f97566f80faf9cd46c1215fe1eb657939ec4e9c7fb14f6943bb9fd276883",
+        "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7"
+      ],
+      "latency_ms": 454.6262000221759,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "policy-q05",
+      "document_id": "policy",
+      "language": "hi",
+      "category": "table_evidence",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7",
+          "score": 0.17779791355133057,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+          "score": 0.2832064628601074,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "25c7f97566f80faf9cd46c1215fe1eb657939ec4e9c7fb14f6943bb9fd276883",
+          "score": 0.3374103307723999,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "aff0ff63876313ee2b65b641c4e6d8a2d091c22983bb5c9cf2d081cd99cb23ba",
+          "score": 0.3832055330276489,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7",
+        "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+        "25c7f97566f80faf9cd46c1215fe1eb657939ec4e9c7fb14f6943bb9fd276883"
+      ],
+      "latency_ms": 460.97319992259145,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9639404333166532,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "policy-q05",
+      "document_id": "policy",
+      "language": "hi",
+      "category": "table_evidence",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7",
+          "score": 2.1820045209922156,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+          "score": 0.6569332582025514,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7",
+        "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4"
+      ],
+      "latency_ms": 1.9922999199479818,
+      "metrics": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.8262346571285599,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "policy-q05",
+      "document_id": "policy",
+      "language": "hi",
+      "category": "table_evidence",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7",
+          "score": 0.03278688524590164,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+          "score": 0.03225806451612903,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "25c7f97566f80faf9cd46c1215fe1eb657939ec4e9c7fb14f6943bb9fd276883",
+          "score": 0.015873015873015872,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "aff0ff63876313ee2b65b641c4e6d8a2d091c22983bb5c9cf2d081cd99cb23ba",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7",
+        "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+        "25c7f97566f80faf9cd46c1215fe1eb657939ec4e9c7fb14f6943bb9fd276883"
+      ],
+      "latency_ms": 463.7748999521136,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9639404333166532,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "fees-q01",
+      "document_id": "fees",
+      "language": "en",
+      "category": "reference_keyword",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+          "score": 0.19182521104812622,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+          "score": 0.31088483333587646,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+          "score": 0.31744688749313354,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "41b44f1a4219b141d0381e48641ef86f5c3372e6a0022391edf4076041fe3f7a",
+          "score": 0.3491039276123047,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+        "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+        "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab"
+      ],
+      "latency_ms": 444.29820007644594,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "fees-q01",
+      "document_id": "fees",
+      "language": "en",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+          "score": 6.439653805485765,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+          "score": 2.42380024504258,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+          "score": 1.7205831827328124,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "41b44f1a4219b141d0381e48641ef86f5c3372e6a0022391edf4076041fe3f7a",
+          "score": 1.3056015264258165,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+        "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+        "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f"
+      ],
+      "latency_ms": 0.5217997822910547,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "fees-q01",
+      "document_id": "fees",
+      "language": "en",
+      "category": "reference_keyword",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+          "score": 0.03278688524590164,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+          "score": 0.03200204813108039,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+          "score": 0.03200204813108039,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "41b44f1a4219b141d0381e48641ef86f5c3372e6a0022391edf4076041fe3f7a",
+          "score": 0.03125,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+        "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+        "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab"
+      ],
+      "latency_ms": 455.8782000094652,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "fees-q04",
+      "document_id": "fees",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+          "score": 0.225058913230896,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+          "score": 0.25971537828445435,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+          "score": 0.3369394540786743,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "41b44f1a4219b141d0381e48641ef86f5c3372e6a0022391edf4076041fe3f7a",
+          "score": 0.36992883682250977,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+        "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+        "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab"
+      ],
+      "latency_ms": 484.370999969542,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "fees-q04",
+      "document_id": "fees",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+          "score": 1.8035749955595597,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+          "score": 1.4781799162871903,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+          "score": 1.4491257556075638,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+        "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+        "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249"
+      ],
+      "latency_ms": 1.8202001228928566,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 0.5,
+        "ndcg": 0.6590018048024133,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "fees-q04",
+      "document_id": "fees",
+      "language": "mixed",
+      "category": "multi_condition",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+          "score": 0.03252247488101534,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+          "score": 0.032266458495966696,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+          "score": 0.03200204813108039,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "41b44f1a4219b141d0381e48641ef86f5c3372e6a0022391edf4076041fe3f7a",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+        "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+        "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249"
+      ],
+      "latency_ms": 489.8579001892358,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9639404333166532,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "circular-q02",
+      "document_id": "circular",
+      "language": "te",
+      "category": "semantic_paraphrase",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "255e5a98de5052d55d84010e2304729578f92656712e85fbb62d25d2e2368b92",
+          "score": 0.21986693143844604,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "6a56bc3a86607ed83bba375bed6419d02741b91b0cf54d40396dc0be9e70b664",
+          "score": 0.3379756808280945,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "44818ac69a3225494c0d24b3979a63d5a7c0ca531159c0cab9c89479a20addf5",
+          "score": 0.34719228744506836,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "06f86124d657bc159e0f48d5420fc296f4987e37c27aa12fa99471457d96c3c3",
+          "score": 0.3727755546569824,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "255e5a98de5052d55d84010e2304729578f92656712e85fbb62d25d2e2368b92",
+        "6a56bc3a86607ed83bba375bed6419d02741b91b0cf54d40396dc0be9e70b664",
+        "44818ac69a3225494c0d24b3979a63d5a7c0ca531159c0cab9c89479a20addf5"
+      ],
+      "latency_ms": 424.2697001900524,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "circular-q02",
+      "document_id": "circular",
+      "language": "te",
+      "category": "semantic_paraphrase",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [],
+      "final_chunk_ids": [],
+      "latency_ms": 0.4958000499755144,
+      "metrics": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "circular-q02",
+      "document_id": "circular",
+      "language": "te",
+      "category": "semantic_paraphrase",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "255e5a98de5052d55d84010e2304729578f92656712e85fbb62d25d2e2368b92",
+          "score": 0.01639344262295082,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "6a56bc3a86607ed83bba375bed6419d02741b91b0cf54d40396dc0be9e70b664",
+          "score": 0.016129032258064516,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "44818ac69a3225494c0d24b3979a63d5a7c0ca531159c0cab9c89479a20addf5",
+          "score": 0.015873015873015872,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "06f86124d657bc159e0f48d5420fc296f4987e37c27aa12fa99471457d96c3c3",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "255e5a98de5052d55d84010e2304729578f92656712e85fbb62d25d2e2368b92",
+        "6a56bc3a86607ed83bba375bed6419d02741b91b0cf54d40396dc0be9e70b664",
+        "44818ac69a3225494c0d24b3979a63d5a7c0ca531159c0cab9c89479a20addf5"
+      ],
+      "latency_ms": 471.49550006724894,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "employment-q01",
+      "document_id": "employment",
+      "language": "hi",
+      "category": "reference_keyword",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+          "score": 0.19288921356201172,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153",
+          "score": 0.3278557062149048,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "3ac8da472d6e85b25f198f9ccd617754f5a952ef1874f50bd14a753aaa3cdd40",
+          "score": 0.3285844326019287,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "9d59137e6fd890cdab95a0cc70c59baba3fee45aa98a86c7acd4a55e1f6c3268",
+          "score": 0.3385101556777954,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+        "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153",
+        "3ac8da472d6e85b25f198f9ccd617754f5a952ef1874f50bd14a753aaa3cdd40"
+      ],
+      "latency_ms": 491.23200005851686,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "employment-q01",
+      "document_id": "employment",
+      "language": "hi",
+      "category": "reference_keyword",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+          "score": 2.4449909257080553,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96"
+      ],
+      "latency_ms": 0.503400107845664,
+      "metrics": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.8262346571285599,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "employment-q01",
+      "document_id": "employment",
+      "language": "hi",
+      "category": "reference_keyword",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+          "score": 0.03278688524590164,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153",
+          "score": 0.016129032258064516,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "3ac8da472d6e85b25f198f9ccd617754f5a952ef1874f50bd14a753aaa3cdd40",
+          "score": 0.015873015873015872,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "9d59137e6fd890cdab95a0cc70c59baba3fee45aa98a86c7acd4a55e1f6c3268",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+        "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153",
+        "3ac8da472d6e85b25f198f9ccd617754f5a952ef1874f50bd14a753aaa3cdd40"
+      ],
+      "latency_ms": 465.6669001560658,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "employment-q04",
+      "document_id": "employment",
+      "language": "te",
+      "category": "multi_condition",
+      "method": "dense",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+          "score": 0.21259301900863647,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "3ac8da472d6e85b25f198f9ccd617754f5a952ef1874f50bd14a753aaa3cdd40",
+          "score": 0.31451040506362915,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153",
+          "score": 0.31598663330078125,
+          "score_kind": "cosine_distance"
+        },
+        {
+          "chunk_id": "9d59137e6fd890cdab95a0cc70c59baba3fee45aa98a86c7acd4a55e1f6c3268",
+          "score": 0.32619810104370117,
+          "score_kind": "cosine_distance"
+        }
+      ],
+      "final_chunk_ids": [
+        "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+        "3ac8da472d6e85b25f198f9ccd617754f5a952ef1874f50bd14a753aaa3cdd40",
+        "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153"
+      ],
+      "latency_ms": 519.5977999828756,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "employment-q04",
+      "document_id": "employment",
+      "language": "te",
+      "category": "multi_condition",
+      "method": "bm25",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+          "score": 1.9263064461918185,
+          "score_kind": "bm25"
+        },
+        {
+          "chunk_id": "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153",
+          "score": 0.7753849816433286,
+          "score_kind": "bm25"
+        }
+      ],
+      "final_chunk_ids": [
+        "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+        "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153"
+      ],
+      "latency_ms": 1.251300098374486,
+      "metrics": {
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.8262346571285599,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    },
+    {
+      "query_id": "employment-q04",
+      "document_id": "employment",
+      "language": "te",
+      "category": "multi_condition",
+      "method": "hybrid",
+      "review_status": "approved",
+      "ranked": [
+        {
+          "chunk_id": "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+          "score": 0.03278688524590164,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153",
+          "score": 0.03200204813108039,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "3ac8da472d6e85b25f198f9ccd617754f5a952ef1874f50bd14a753aaa3cdd40",
+          "score": 0.016129032258064516,
+          "score_kind": "rrf"
+        },
+        {
+          "chunk_id": "9d59137e6fd890cdab95a0cc70c59baba3fee45aa98a86c7acd4a55e1f6c3268",
+          "score": 0.015625,
+          "score_kind": "rrf"
+        }
+      ],
+      "final_chunk_ids": [
+        "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+        "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153",
+        "3ac8da472d6e85b25f198f9ccd617754f5a952ef1874f50bd14a753aaa3cdd40"
+      ],
+      "latency_ms": 477.80989995226264,
+      "metrics": {
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9639404333166532,
+        "hit_rate": 1.0,
+        "empty_accuracy": null
+      }
+    }
+  ],
+  "summary": {
+    "bm25": {
+      "category:multi_condition": {
+        "queries": 7,
+        "answerable": 7,
+        "recall": 0.6904761904761905,
+        "precision": 0.47619047619047616,
+        "mrr": 0.7857142857142857,
+        "ndcg": 0.6753303879803965,
+        "hit_rate": 0.8571428571428571,
+        "empty_accuracy": null,
+        "latency_ms_mean": 1.914771440039788
+      },
+      "category:numerical_date": {
+        "queries": 1,
+        "answerable": 1,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 0.649500172585249
+      },
+      "category:reference_keyword": {
+        "queries": 4,
+        "answerable": 4,
+        "recall": 0.75,
+        "precision": 0.5833333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.91311732856428,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 2.226899960078299
+      },
+      "category:semantic_paraphrase": {
+        "queries": 2,
+        "answerable": 2,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 2.2293500369414687
+      },
+      "category:table_evidence": {
+        "queries": 2,
+        "answerable": 2,
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.5508231047523733,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 2.9977000085636973
+      },
+      "language:en": {
+        "queries": 4,
+        "answerable": 4,
+        "recall": 0.75,
+        "precision": 0.5833333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.7754115523761866,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 3.1018249574117362
+      },
+      "language:hi": {
+        "queries": 3,
+        "answerable": 3,
+        "recall": 0.3333333333333333,
+        "precision": 0.2222222222222222,
+        "mrr": 0.6666666666666666,
+        "ndcg": 0.5508231047523733,
+        "hit_rate": 0.6666666666666666,
+        "empty_accuracy": null,
+        "latency_ms_mean": 1.048400066792965
+      },
+      "language:mixed": {
+        "queries": 4,
+        "answerable": 4,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 0.875,
+        "ndcg": 0.9147504512006033,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 1.643249997869134
+      },
+      "language:te": {
+        "queries": 5,
+        "answerable": 5,
+        "recall": 0.16666666666666666,
+        "precision": 0.13333333333333333,
+        "mrr": 0.4,
+        "ndcg": 0.21366218221207237,
+        "hit_rate": 0.4,
+        "empty_accuracy": null,
+        "latency_ms_mean": 2.2578200325369835
+      },
+      "overall": {
+        "queries": 16,
+        "answerable": 16,
+        "recall": 0.5520833333333334,
+        "precision": 0.3958333333333333,
+        "mrr": 0.71875,
+        "ndcg": 0.5925892649765401,
+        "hit_rate": 0.75,
+        "empty_accuracy": null,
+        "latency_ms_mean": 2.088412511511706
+      }
+    },
+    "dense": {
+      "category:multi_condition": {
+        "queries": 7,
+        "answerable": 7,
+        "recall": 1.0,
+        "precision": 0.7142857142857143,
+        "mrr": 1.0,
+        "ndcg": 0.974473387801969,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 489.2534857083644
+      },
+      "category:numerical_date": {
+        "queries": 1,
+        "answerable": 1,
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 480.3043999709189
+      },
+      "category:reference_keyword": {
+        "queries": 4,
+        "answerable": 4,
+        "recall": 1.0,
+        "precision": 0.75,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 481.52692505391315
+      },
+      "category:semantic_paraphrase": {
+        "queries": 2,
+        "answerable": 2,
+        "recall": 1.0,
+        "precision": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 445.21535001695156
+      },
+      "category:table_evidence": {
+        "queries": 2,
+        "answerable": 2,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9819702166583266,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 449.02010005898774
+      },
+      "language:en": {
+        "queries": 4,
+        "answerable": 4,
+        "recall": 1.0,
+        "precision": 0.75,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 467.98567508812994
+      },
+      "language:hi": {
+        "queries": 3,
+        "answerable": 3,
+        "recall": 1.0,
+        "precision": 0.5555555555555556,
+        "mrr": 1.0,
+        "ndcg": 0.9879801444388844,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 477.5031999840091
+      },
+      "language:mixed": {
+        "queries": 4,
+        "answerable": 4,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 493.0711750057526
+      },
+      "language:te": {
+        "queries": 5,
+        "answerable": 5,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9642627429227566,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 468.58407999388874
+      },
+      "overall": {
+        "queries": 16,
+        "answerable": 16,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9865783842456523,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 476.22858751856256
+      }
+    },
+    "hybrid": {
+      "category:multi_condition": {
+        "queries": 7,
+        "answerable": 7,
+        "recall": 1.0,
+        "precision": 0.7142857142857143,
+        "mrr": 1.0,
+        "ndcg": 0.9641706544638698,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 476.26200002352044
+      },
+      "category:numerical_date": {
+        "queries": 1,
+        "answerable": 1,
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 477.69999993033707
+      },
+      "category:reference_keyword": {
+        "queries": 4,
+        "answerable": 4,
+        "recall": 1.0,
+        "precision": 0.75,
+        "mrr": 1.0,
+        "ndcg": 0.9909851083291633,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 468.1376250227913
+      },
+      "category:semantic_paraphrase": {
+        "queries": 2,
+        "answerable": 2,
+        "recall": 1.0,
+        "precision": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 462.7157000359148
+      },
+      "category:table_evidence": {
+        "queries": 2,
+        "answerable": 2,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.88032400715358,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 457.32230006251484
+      },
+      "language:en": {
+        "queries": 4,
+        "answerable": 4,
+        "recall": 1.0,
+        "precision": 0.75,
+        "mrr": 1.0,
+        "ndcg": 0.9401620035767899,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 464.4383250270039
+      },
+      "language:hi": {
+        "queries": 3,
+        "answerable": 3,
+        "recall": 1.0,
+        "precision": 0.5555555555555556,
+        "mrr": 1.0,
+        "ndcg": 0.9879801444388844,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 469.0472666795055
+      },
+      "language:mixed": {
+        "queries": 4,
+        "answerable": 4,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9909851083291633,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 487.3149750637822
+      },
+      "language:te": {
+        "queries": 5,
+        "answerable": 5,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9570508295860872,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 462.00109999626875
+      },
+      "overall": {
+        "queries": 16,
+        "answerable": 16,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9671114393044314,
+        "hit_rate": 1.0,
+        "empty_accuracy": null,
+        "latency_ms_mean": 470.2600312739378
+      }
+    }
+  }
+}

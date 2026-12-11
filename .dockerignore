@@ -1,0 +1,43 @@
+# Ignore secrets, env files and credentials
+.env
+.env.*
+backend/.env
+backend/.env.*
+*.pem
+*.key
+*.cert
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Frontend dependencies and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Database dumps, backups, and local storage
+backups/
+*.dump
+*.sql
+*.sqlite3
+*.db
+data/
+uploads/
+backend/data/
+backend/uploads/
+backend/data/chroma/
+backend/data/documents/
+
+# Logs and system files
+*.log
+logs/
+.git/
+.vscode/
+.idea/

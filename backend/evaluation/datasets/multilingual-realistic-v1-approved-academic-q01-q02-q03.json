@@ -1,0 +1,1043 @@
+{
+  "version": "multilingual-realistic-v1",
+  "label_status": "approved",
+  "pipeline_version": "benchmark-v1",
+  "schema_version": 1,
+  "grade_scale": {
+    "0": "irrelevant",
+    "1": "partially relevant",
+    "2": "highly relevant"
+  },
+  "documents": [
+    {
+      "id": "academic",
+      "title": "Veyara Institute: Academic Regulation AR-27",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "label": "academic-c1",
+          "text": "AR-27 applies to the 2027 four-year B.Tech intake at Veyara Institute. Graduation requires 160 earned credits and a cumulative grade point average of at least 5.00. Audit courses carry no earned credits.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 157,
+            "end": 360
+          }
+        },
+        {
+          "id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "label": "academic-c2",
+          "text": "A student may replace one failed open elective with another approved open elective before semester six. Core courses cannot be replaced. A replacement still requires the programme chair's written approval; it does not erase the failed attempt from the transcript.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 386,
+            "end": 649
+          }
+        },
+        {
+          "id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "label": "academic-c3",
+          "text": "Credit classification | Required credits\nCore courses | 100\nProgramme electives | 32\nOpen electives | 16\nProject | 12\nAudit courses | 0",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 675,
+            "end": 810
+          }
+        },
+        {
+          "id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "label": "academic-c4",
+          "text": "Submit an elective replacement request through the academic desk by 12 January 2027, 16:00 IST. The chair will publish decisions by 19 January 2027. Late requests move to the next semester; the January decision date is not a second application deadline.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 836,
+            "end": 1089
+          }
+        }
+      ]
+    },
+    {
+      "id": "examinations",
+      "title": "Nirava College: Examination Circular EX-14",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "bf5271f4871a8b39f9fa6b2afaaeb1aa9599818fba4d90314797e90a820a3ca8",
+          "label": "examinations-c1",
+          "text": "EX-14 covers semester-end examinations at Nirava College. Students normally need 75% attendance in each course and a valid examination registration. Attendance is assessed course by course, not as a semester-wide average.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 1180,
+            "end": 1401
+          }
+        },
+        {
+          "id": "4268ae783ae9f1e5a70efebd6c12645a974f8a3505ca9bfa239fc0e768e3caaa",
+          "label": "examinations-c2",
+          "text": "Students with attendance from 65% to below 75% may request condonation for a documented medical absence. The examination board must approve the request. Attendance below 65% cannot be condoned, and payment of a fee alone does not guarantee permission.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 1431,
+            "end": 1682
+          }
+        },
+        {
+          "id": "95ee7885bfc28612556ed805e1d9546c443897718965d087386f16ad8fdf9bff",
+          "label": "examinations-c3",
+          "text": "Examination service | Fee in INR\nRegular course registration | 600\nSupplementary course registration | 850\nMedical condonation request | 300\nAnswer-script copy | 150",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 1712,
+            "end": 1877
+          }
+        },
+        {
+          "id": "442ace2f1b9a46ebc81e5cb13dbb5e091447472db67ba49c3f9ffc3fc2ddb47a",
+          "label": "examinations-c4",
+          "text": "Regular examination registration closes on 8 March 2027 at 17:00 IST. Medical condonation requests close on 5 March 2027. Supplementary registration uses a separate window ending 15 March 2027.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 1907,
+            "end": 2100
+          }
+        }
+      ]
+    },
+    {
+      "id": "scholarship",
+      "title": "Sahira Learning Trust: Scholarship SCH-09",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "48b51c00b2353f64f7200462aa0a686dcb4c636c171e2408226251d17845bffe",
+          "label": "scholarship-c1",
+          "text": "SCH-09 is a fictional tuition scholarship for first-year undergraduates at Veyara Institute. Applicants need at least 80% in their qualifying examination and annual household income not exceeding INR 240000. The award does not cover hostel charges.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 2188,
+            "end": 2436
+          }
+        },
+        {
+          "id": "df47eb3179ea3f9845ff850a9b1a7eb1a4af3c79b7887a1962b294c361cdf4cf",
+          "label": "scholarship-c2",
+          "text": "An applicant already receiving another full tuition scholarship is ineligible. A partial book grant is allowed. Students with a certified disability may apply with 75% marks; the income ceiling remains unchanged. Renewal requires a CGPA of 6.50 and no disciplinary suspension.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 2465,
+            "end": 2741
+          }
+        },
+        {
+          "id": "dcdcf46c1f3cb310ddc8f3eed02604778baca2c33dcee93060ad19fbf3c36715",
+          "label": "scholarship-c3",
+          "text": "Award component | Annual maximum in INR\nTuition support | 30000\nBook allowance | 4000\nHostel support | Not provided",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 2770,
+            "end": 2885
+          }
+        },
+        {
+          "id": "3c8aa198fbeee4bc64bfe4c2fea9db40a0392aeaf39fe0c5e2713d995d0f943d",
+          "label": "scholarship-c4",
+          "text": "Upload the marks sheet, income certificate and admission letter by 30 June 2027, 18:00 IST. Corrections to submitted applications are allowed until 3 July 2027; new applications are not accepted during the correction window.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 2914,
+            "end": 3138
+          }
+        }
+      ]
+    },
+    {
+      "id": "internship",
+      "title": "Talora Analytics: Internship Notice INT-22",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "9e59563a6accce0512bdcb53e926e12ce5e1445fb9dc0bd72fe9e1d206418592",
+          "label": "internship-c1",
+          "text": "INT-22 invites third-year B.Tech students in computing or electronics to a six-week data operations internship at Talora Analytics. Applicants need a CGPA of at least 7.00 and no active backlogs. The advertised role is data operations, not software development.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 3225,
+            "end": 3486
+          }
+        },
+        {
+          "id": "97b33d363e21e9a8da9b24a37d2a9da365f0a7516933019b11e406cf2cd59fd7",
+          "label": "internship-c2",
+          "text": "Applicants must be available on site for all six weeks. Remote participation is not offered. A laboratory examination may justify up to two approved absence days, but the internship end date will not be extended. A college nomination is required in addition to the online form.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 3514,
+            "end": 3791
+          }
+        },
+        {
+          "id": "03bdd798390c3e029e34a95483bd13457c37e9ffb1dbd9d69fcd94ef47e8dfb3",
+          "label": "internship-c3",
+          "text": "Item | Provision\nMonthly stipend | INR 12000\nTravel reimbursement | None\nLunch on working days | Included\nCompletion certificate | After supervisor approval",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 3819,
+            "end": 3975
+          }
+        },
+        {
+          "id": "31e4d1f5fc68e8d5937eb6fbc1066a9eeb18cc2997714ed9ae52c8ecbe76ad27",
+          "label": "internship-c4",
+          "text": "The online form and college nomination must arrive by 20 April 2027. Interviews run from 27 to 29 April. The internship runs from 10 May to 18 June 2027. Applications submitted after the deadline will not be considered.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 4003,
+            "end": 4222
+          }
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "title": "Fictional Aroha District: Skill Access Scheme GS-31",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "97e4254d79ed70bd266a7bdcca15616194b97bf436330507b324badca28f3c85",
+          "label": "scheme-c1",
+          "text": "GS-31 is a fictional skill-training scheme of the imaginary Aroha District Council. Applicants must be district residents aged 18 to 30 inclusive, with annual household income of at most INR 180000. The scheme pays approved training fees, not an unrestricted cash benefit.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 4310,
+            "end": 4582
+          }
+        },
+        {
+          "id": "86cba94ff0e2c008f258902729bde95217d0db20d8e651344b4ba3229be5fbca",
+          "label": "scheme-c2",
+          "text": "Registered apprentices are not eligible while their apprenticeship is active. Applicants with a certified disability may be up to 35 years old; residency and income rules still apply. A previous short workshop does not count as an apprenticeship.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 4606,
+            "end": 4852
+          }
+        },
+        {
+          "id": "772eb61ab1393432ae864b0748d8fd927f2e12c706043258ce8a2f366afe2af9",
+          "label": "scheme-c3",
+          "text": "Training track | Fee support ceiling\nSolar equipment maintenance | INR 18000\nOffice data processing | INR 12000\nTailoring | INR 10000",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 4876,
+            "end": 5009
+          }
+        },
+        {
+          "id": "f46705a7c61bbac4afb64d85ff3b01cc390ac1560384e5d9f51c77c9f197f06f",
+          "label": "scheme-c4",
+          "text": "Applications open on 1 August 2027 and close on 31 August 2027. Submit residency proof, age proof and an income certificate issued within the previous six months. Selection lists are scheduled for 15 September 2027.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 5033,
+            "end": 5248
+          }
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "title": "Velora Systems: Fictional Offer OF-204",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "8e44789b5ccdc86ddbb9cf1cf21caf9cf82dc5390a1edcf2b14a9727bbb81144",
+          "label": "offer-c1",
+          "text": "Offer OF-204 appoints fictional candidate Kiran Veda as a Junior Quality Analyst at Velora Systems. The work location is the imaginary city of Neralis. The offer is conditional on degree completion and satisfactory verification of submitted qualifications.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 5321,
+            "end": 5577
+          }
+        },
+        {
+          "id": "2279d52752ca4fb6ca6a79551fc225a2226dcac76e39f57fee3a58e60a5d312f",
+          "label": "offer-c2",
+          "text": "Probation lasts six months from joining. During probation either party must give 15 calendar days' notice; after confirmation the notice period is 60 calendar days. Remote work requires written manager approval and is not an entitlement in the offer.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 5600,
+            "end": 5850
+          }
+        },
+        {
+          "id": "3dcb263b7af9640baa0a5bc89ef0d7a2f515da0b5e1828c690f375e93b00db4b",
+          "label": "offer-c3",
+          "text": "Monthly component | INR\nBasic pay | 24000\nHousing allowance | 9600\nTransport allowance | 2400\nGross before deductions | 36000",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 5873,
+            "end": 5998
+          }
+        },
+        {
+          "id": "badd091c13afa0f752e8a6fb320e46a425ca9c28afda5c612d5b8b019f393295",
+          "label": "offer-c4",
+          "text": "Accept the offer by 10 July 2027 and join on 2 August 2027. A request to defer joining must reach HR before 20 July 2027 and requires written approval. Acceptance alone does not approve a deferred joining date.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 6021,
+            "end": 6231
+          }
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Veyara Research Office: Pilot Protocol RP-08",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "3883c370cf3a65ea88ff73a0f4198cade390598c0e3c5662242b070f696714dd",
+          "label": "research-c1",
+          "text": "RP-08 proposes a fictional pilot study comparing two campus water-saving messages. Sixty volunteer students will be randomly assigned to message A or B. The main outcome is self-reported tap-use duration over two weeks; the pilot does not measure actual water volume.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 6316,
+            "end": 6583
+          }
+        },
+        {
+          "id": "74b4f946cea96be0b2eaa8c4c692e98b3b5ac32036852ff03d3959e6cb1acaf4",
+          "label": "research-c2",
+          "text": "Participation requires age 18 or above and written consent. Students may withdraw without academic penalty. Volunteers enrolled in the investigator's assessed course are excluded to reduce pressure to participate. Only aggregated findings may appear in public reports.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 6609,
+            "end": 6877
+          }
+        },
+        {
+          "id": "852a217d22514c8d20f8b5dac96327f0c2100512b77c8921377f31c815bb95cd",
+          "label": "research-c3",
+          "text": "Study group | Target volunteers | Observation period\nMessage A | 30 | 14 days\nMessage B | 30 | 14 days\nTotal | 60 | 14 days",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 6903,
+            "end": 7026
+          }
+        },
+        {
+          "id": "60667ce7c43213c0a3d02f31943fffb183a983b3e34b97166a2e908fc34fd4c5",
+          "label": "research-c4",
+          "text": "Ethics approval must be recorded before recruitment begins on 5 September 2027. Recruitment closes on 12 September; observation starts on 15 September and ends on 28 September 2027. These are proposed dates, not completed study results.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 7052,
+            "end": 7288
+          }
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "Nirava College: Research Data Policy DP-16",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "0fcc6ee5c818edf7a7126ace3b4fe50511a6fcdbb6b11b36363de28202ff29a4",
+          "label": "policy-c1",
+          "text": "DP-16 governs research data held by Nirava College departments. Identifiable interview recordings must be stored in the restricted research vault. Anonymised transcripts may be shared for approved research, but pseudonymised transcripts remain restricted if a re-identification key exists.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 7367,
+            "end": 7656
+          }
+        },
+        {
+          "id": "25c7f97566f80faf9cd46c1215fe1eb657939ec4e9c7fb14f6943bb9fd276883",
+          "label": "policy-c2",
+          "text": "External sharing requires participant consent that covers the proposed use and approval from the data steward. Public-interest purpose alone does not remove these requirements. Legally mandated retention suspends ordinary deletion until the legal hold is released.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 7680,
+            "end": 7944
+          }
+        },
+        {
+          "id": "008af888bae9a4ad7a6d08172ebba0b9d34b23865267bf5eda0b97a0bb5c18d7",
+          "label": "policy-c3",
+          "text": "Record class | Standard retention\nIdentifiable audio | 12 months after transcription\nAnonymised transcript | 5 years after project closure\nConsent forms | 7 years after project closure",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 7968,
+            "end": 8152
+          }
+        },
+        {
+          "id": "aff0ff63876313ee2b65b641c4e6d8a2d091c22983bb5c9cf2d081cd99cb23ba",
+          "label": "policy-c4",
+          "text": "Departments must submit their first data inventory by 15 October 2027. The steward reviews access permissions every six months. A suspected data exposure must be reported within 24 hours of discovery, even if the full scope is not yet known.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 8176,
+            "end": 8417
+          }
+        }
+      ]
+    },
+    {
+      "id": "fees",
+      "title": "Veyara Accounts Office: Fee Schedule FS-12",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "251a0a36a8ac58a83394c4b50bb496ce5c02de45e2927ba0d738e7bf3ad2d249",
+          "label": "fees-c1",
+          "text": "FS-12 applies to semester-one fees for the 2027 B.Tech intake. Tuition and laboratory fees are recurring semester charges. The caution deposit is paid once on admission and is refundable after clearance of dues; it is not a tuition discount.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 8492,
+            "end": 8733
+          }
+        },
+        {
+          "id": "b4dbdaf3e3145033a48af013c54cf85a1b1b7fac786dea9c81975ca8b949064f",
+          "label": "fees-c2",
+          "text": "Approved scholarship recipients may defer only the tuition portion until the scholarship is credited. Laboratory and registration fees remain due on the normal date. The refundable caution deposit cannot be used to pay outstanding tuition while the student is enrolled.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 8755,
+            "end": 9024
+          }
+        },
+        {
+          "id": "f5f41c829012587515dddbc6861ca0112aab16bdf9a77543a4e59c44a22164ab",
+          "label": "fees-c3",
+          "text": "Charge | INR\nTuition | 42000\nLaboratory | 6000\nRegistration | 1500\nRefundable caution deposit | 5000\nTotal payable on admission | 54500",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 9046,
+            "end": 9181
+          }
+        },
+        {
+          "id": "41b44f1a4219b141d0381e48641ef86f5c3372e6a0022391edf4076041fe3f7a",
+          "label": "fees-c4",
+          "text": "Pay semester-one fees by 25 July 2027. A flat late fee of INR 500 applies from 26 July through 2 August. Payments after 2 August require accounts-office approval; paying the late fee does not extend this approval window.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 9203,
+            "end": 9423
+          }
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Nirava Academic Office: Calendar CAL-03",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "c68665f2a96560a347336095375766a18d719ba6ae60a054e18373fc755678f4",
+          "label": "calendar-c1",
+          "text": "CAL-03 is the provisional autumn 2027 calendar for Nirava College. Teaching starts on 4 August 2027. Laboratory groups follow their assigned slots; a lecture holiday does not automatically cancel a separately scheduled assessment.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 9503,
+            "end": 9733
+          }
+        },
+        {
+          "id": "4a3ae41a4598ddff806636ce037d6fc2fe8e8020b35f4646e461b00f7a7526d9",
+          "label": "calendar-c2",
+          "text": "A missed laboratory assessment may be rescheduled only for certified illness or an approved institutional event. The student must notify the course coordinator within two working days. Personal travel is not an approved reason for a make-up assessment.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 9759,
+            "end": 10011
+          }
+        },
+        {
+          "id": "c9a28f1e4b1fb774916b0ea5433b7d1982f32887792fa8e0055a14d43ef418a3",
+          "label": "calendar-c3",
+          "text": "Event | Date | Time\nOrientation | 2 August 2027 | 09:00-12:00\nMid-semester test | 20 September 2027 | 10:00-12:00\nProject review | 18 October 2027 | 14:00-17:00\nSemester-end examination | 22 November 2027 | 09:00-12:00",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 10037,
+            "end": 10255
+          }
+        },
+        {
+          "id": "c1135b0603f738f583c727e5b4be976607cf0f6b829c4f892dbd3fd3443acf31",
+          "label": "calendar-c4",
+          "text": "Course registration closes on 8 August 2027. Timetable clashes must be reported by 10 August. Requests to change laboratory groups close on 12 August, subject to available capacity. A group-change request does not excuse attendance in the original group.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 10281,
+            "end": 10535
+          }
+        }
+      ]
+    },
+    {
+      "id": "circular",
+      "title": "Veyara Registrar: Certificate Circular ADM-41",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "6a56bc3a86607ed83bba375bed6419d02741b91b0cf54d40396dc0be9e70b664",
+          "label": "circular-c1",
+          "text": "ADM-41 distinguishes three documents issued by the Veyara registrar. A bonafide certificate confirms current enrolment; a transcript lists grades; a course-completion letter confirms that academic requirements are met but is not the final degree certificate.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 10621,
+            "end": 10879
+          }
+        },
+        {
+          "id": "255e5a98de5052d55d84010e2304729578f92656712e85fbb62d25d2e2368b92",
+          "label": "circular-c2",
+          "text": "Students with unpaid library dues may obtain a bonafide certificate but cannot collect a course-completion letter until clearance is recorded. A transcript may be sent directly to another institution on written authorisation. A friend cannot collect it without signed authorisation and identification.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 10905,
+            "end": 11206
+          }
+        },
+        {
+          "id": "44818ac69a3225494c0d24b3979a63d5a7c0ca531159c0cab9c89479a20addf5",
+          "label": "circular-c3",
+          "text": "Service | Fee | Normal processing\nBonafide certificate | INR 100 | 2 working days\nTranscript set | INR 500 | 7 working days\nCourse-completion letter | INR 200 | 3 working days",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 11232,
+            "end": 11407
+          }
+        },
+        {
+          "id": "06f86124d657bc159e0f48d5420fc296f4987e37c27aa12fa99471457d96c3c3",
+          "label": "circular-c4",
+          "text": "The certificate counter accepts applications from 10:00 to 15:00 on working days. It will be closed on 9 September 2027 for record maintenance. Requests received after 15:00 are logged on the next working day.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 11433,
+            "end": 11642
+          }
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Talora People Office: Leave Policy LP-07",
+      "language": "en",
+      "synthetic": true,
+      "chunks": [
+        {
+          "id": "62c87d2b970907810fb44b95c9b72e3688ea35891dfa0fcf7e116e291d656e96",
+          "label": "employment-c1",
+          "text": "LP-07 applies to confirmed employees of Talora Analytics. Annual leave is 18 working days per calendar year, credited monthly. Trainees follow their training agreement instead. Unused annual leave is distinct from compensatory time earned for approved holiday work.",
+          "ordinal": 0,
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 11727,
+            "end": 11992
+          }
+        },
+        {
+          "id": "3ac8da472d6e85b25f198f9ccd617754f5a952ef1874f50bd14a753aaa3cdd40",
+          "label": "employment-c2",
+          "text": "Up to six unused annual-leave days may be carried into the next year and must be used by 31 March. Compensatory time expires 60 days after it is earned and cannot be carried under the annual-leave rule. Managers must approve leave before travel bookings are made.",
+          "ordinal": 1,
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 12020,
+            "end": 12283
+          }
+        },
+        {
+          "id": "f709654fc2ffb1561dd8f0ad83def7e86ca892cf3dbe440c33dc8df7f68a6153",
+          "label": "employment-c3",
+          "text": "Leave type | Annual entitlement | Evidence\nAnnual leave | 18 working days | Prior approval\nSick leave | 8 working days | Medical note after 2 consecutive days\nPersonal leave | 4 working days | Prior approval",
+          "ordinal": 2,
+          "source_kind": "table",
+          "source_index": 3,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 12311,
+            "end": 12518
+          }
+        },
+        {
+          "id": "9d59137e6fd890cdab95a0cc70c59baba3fee45aa98a86c7acd4a55e1f6c3268",
+          "label": "employment-c4",
+          "text": "Submit requests for three or more consecutive annual-leave days at least seven calendar days before the first day off. Emergency sick leave must be reported by 10:00 on the first day of absence. HR publishes carry-forward balances on 10 January each year.",
+          "ordinal": 3,
+          "source_kind": "paragraph",
+          "source_index": 4,
+          "page_number": null,
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 12546,
+            "end": 12801
+          }
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "academic-q01",
+      "document_id": "academic",
+      "language": "en",
+      "category": "reference_keyword",
+      "text": "Under AR-27, what minimum credits and CGPA do I need to graduate?",
+      "relevance": {
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef": 2,
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1": 0,
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b": 1,
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617": 0
+      },
+      "expected_relevant_chunk_ids": [
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b"
+      ],
+      "no_evidence": false,
+      "no_evidence_reason": null,
+      "evidence": [
+        {
+          "chunk_id": "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef",
+          "quote": "AR-27 applies to the 2027 four-year B.Tech intake at Veyara Institute. Graduation requires 160 earned credits and a cumulative grade point average of at least 5.00. Audit courses carry no earned credits.",
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 157,
+            "end": 360
+          },
+          "explanation": "States the referenced rule and the requested scope or requirement."
+        },
+        {
+          "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+          "quote": "Credit classification | Required credits\nCore courses | 100\nProgramme electives | 32\nOpen electives | 16\nProject | 12\nAudit courses | 0",
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 675,
+            "end": 810
+          },
+          "explanation": "The credit-classification table partially supports the graduation-credit requirement but does not establish the minimum CGPA."
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Project owner",
+        "reviewed_at": "2026-11-24T16:53:49+05:30",
+        "notes": "Approved after human review. The question is clear and answerable from academic-c1. academic-c3 correctly receives Grade 1 because it supports the 160-credit requirement but does not establish the CGPA threshold. The source document is internally consistent.",
+        "history": [
+          {
+            "action": "review_completed",
+            "old_status": "draft_unreviewed",
+            "new_status": "human_reviewed",
+            "reviewer": null,
+            "reviewed_at": null,
+            "explanation": "All 72 questions were reviewed, as explicitly confirmed by the user."
+          },
+          {
+            "action": "grade_correction",
+            "chunk_id": "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b",
+            "chunk_label": "academic-c3",
+            "old_grade": 0,
+            "new_grade": 1,
+            "judgment_kind": "answer_support",
+            "explanation": "The credit-classification table partially supports the graduation-credit requirement but does not establish the minimum CGPA.",
+            "reviewer": null,
+            "reviewed_at": null
+          },
+          {
+            "action": "approval",
+            "old_status": "human_reviewed",
+            "new_status": "approved",
+            "reviewer": "Project owner",
+            "reviewed_at": "2026-11-24T16:53:49+05:30",
+            "timezone": "Asia/Kolkata",
+            "explanation": "Approved after human review. The question is clear and answerable from academic-c1. academic-c3 correctly receives Grade 1 because it supports the 160-credit requirement but does not establish the CGPA threshold. The source document is internally consistent.",
+            "previous_review_metadata": {
+              "status": "human_reviewed",
+              "reviewer": null,
+              "reviewed_at": null,
+              "notes": "Human review completion reported by the user. Not approved. Reviewer identity and review date were not supplied."
+            }
+          }
+        ],
+        "original_review": {
+          "status": "draft_unreviewed",
+          "reviewer": null,
+          "reviewed_at": null,
+          "notes": "Generated wording and relevance judgments require human review.",
+          "history": []
+        },
+        "original_relevance": {
+          "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef": 2,
+          "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1": 0,
+          "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b": 0,
+          "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617": 0
+        }
+      }
+    },
+    {
+      "id": "academic-q02",
+      "document_id": "academic",
+      "language": "te",
+      "category": "semantic_paraphrase",
+      "text": "ఒక తప్పిన ఓపెన్ ఎలెక్టివ్ బదులు ఇంకో కోర్సు తీసుకుంటే పాత ఫెయిల్ రికార్డు పోతుందా?",
+      "relevance": {
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef": 0,
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1": 2,
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b": 0,
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617": 0
+      },
+      "expected_relevant_chunk_ids": [
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1"
+      ],
+      "no_evidence": false,
+      "no_evidence_reason": null,
+      "evidence": [
+        {
+          "chunk_id": "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1",
+          "quote": "A student may replace one failed open elective with another approved open elective before semester six. Core courses cannot be replaced. A replacement still requires the programme chair's written approval; it does not erase the failed attempt from the transcript.",
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 386,
+            "end": 649
+          },
+          "explanation": "States the exception or permission needed to answer the paraphrased question."
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Project owner",
+        "reviewed_at": "2026-11-24T18:48:42+05:30",
+        "notes": "Approved after human review. The Telugu question is understandable and answerable from academic-c2. academic-c2 directly establishes that replacing a failed open elective does not erase the failed attempt from the transcript. The existing relevance grades are correct: academic-c2 receives Grade 2, and academic-c1, academic-c3, and academic-c4 receive Grade 0. No question, grade, evidence, or source-reference corrections are necessary.",
+        "history": [
+          {
+            "action": "review_completed",
+            "old_status": "draft_unreviewed",
+            "new_status": "human_reviewed",
+            "reviewer": null,
+            "reviewed_at": null,
+            "explanation": "All 72 questions were reviewed, as explicitly confirmed by the user."
+          },
+          {
+            "action": "approval",
+            "old_status": "human_reviewed",
+            "new_status": "approved",
+            "reviewer": "Project owner",
+            "reviewed_at": "2026-11-24T18:48:42+05:30",
+            "timezone": "Asia/Kolkata",
+            "explanation": "Approved after human review. The Telugu question is understandable and answerable from academic-c2. academic-c2 directly establishes that replacing a failed open elective does not erase the failed attempt from the transcript. The existing relevance grades are correct: academic-c2 receives Grade 2, and academic-c1, academic-c3, and academic-c4 receive Grade 0. No question, grade, evidence, or source-reference corrections are necessary.",
+            "previous_review_metadata": {
+              "status": "human_reviewed",
+              "reviewer": null,
+              "reviewed_at": null,
+              "notes": "Human review completion reported by the user. Not approved. Reviewer identity and review date were not supplied."
+            }
+          }
+        ],
+        "original_review": {
+          "status": "draft_unreviewed",
+          "reviewer": null,
+          "reviewed_at": null,
+          "notes": "Generated wording and relevance judgments require human review.",
+          "history": []
+        },
+        "original_relevance": {
+          "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef": 0,
+          "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1": 2,
+          "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b": 0,
+          "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617": 0
+        }
+      }
+    },
+    {
+      "id": "academic-q03",
+      "document_id": "academic",
+      "language": "hi",
+      "category": "numerical_date",
+      "text": "वैकल्पिक विषय बदलने की अर्जी कब तक देनी है, और निर्णय कब आएगा?",
+      "relevance": {
+        "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef": 0,
+        "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1": 0,
+        "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b": 0,
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617": 2
+      },
+      "expected_relevant_chunk_ids": [
+        "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617"
+      ],
+      "no_evidence": false,
+      "no_evidence_reason": null,
+      "evidence": [
+        {
+          "chunk_id": "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617",
+          "quote": "Submit an elective replacement request through the academic desk by 12 January 2027, 16:00 IST. The chair will publish decisions by 19 January 2027. Late requests move to the next semester; the January decision date is not a second application deadline.",
+          "source_ref": {
+            "path": "multilingual-realistic-v1-corpus.md",
+            "start": 836,
+            "end": 1089
+          },
+          "explanation": "Provides the requested deadline, time window or procedure."
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Project owner",
+        "reviewed_at": "2026-11-24T19:21:49+05:30",
+        "notes": "Approved after human review. The Hindi question is understandable and answerable from academic-c4. academic-c4 directly provides the elective replacement application deadline of 12 January 2027 at 16:00 IST and the decision publication deadline of by 19 January 2027. The distinction between the application deadline and decision deadline is clear. The existing relevance grades are correct: academic-c4 receives Grade 2, while academic-c1, academic-c2, and academic-c3 receive Grade 0. No question, grade, evidence, or source-reference corrections are necessary.",
+        "history": [
+          {
+            "action": "review_completed",
+            "old_status": "draft_unreviewed",
+            "new_status": "human_reviewed",
+            "reviewer": null,
+            "reviewed_at": null,
+            "explanation": "All 72 questions were reviewed, as explicitly confirmed by the user."
+          },
+          {
+            "action": "approval",
+            "old_status": "human_reviewed",
+            "new_status": "approved",
+            "reviewer": "Project owner",
+            "reviewed_at": "2026-11-24T19:21:49+05:30",
+            "timezone": "Asia/Kolkata",
+            "explanation": "Approved after human review. The Hindi question is understandable and answerable from academic-c4. academic-c4 directly provides the elective replacement application deadline of 12 January 2027 at 16:00 IST and the decision publication deadline of by 19 January 2027. The distinction between the application deadline and decision deadline is clear. The existing relevance grades are correct: academic-c4 receives Grade 2, while academic-c1, academic-c2, and academic-c3 receive Grade 0. No question, grade, evidence, or source-reference corrections are necessary.",
+            "previous_review_metadata": {
+              "status": "human_reviewed",
+              "reviewer": null,
+              "reviewed_at": null,
+              "notes": "Human review completion reported by the user. Not approved. Reviewer identity and review date were not supplied."
+            }
+          }
+        ],
+        "original_review": {
+          "status": "draft_unreviewed",
+          "reviewer": null,
+          "reviewed_at": null,
+          "notes": "Generated wording and relevance judgments require human review.",
+          "history": []
+        },
+        "original_relevance": {
+          "7f53a2dbe7f535552536747c2511df8a1b13ea952010d7e7334837058b9d4bef": 0,
+          "a1ae98b0dfa40c8663a90fa0b71ec266bf7f011a4deb5b50c6a91c8218eca1f1": 0,
+          "cc2068ed7cac87fc57b2e59689887681073ba8ba84a539fe0ceeb2d659ce635b": 0,
+          "0797c069982b829738fcf857d4cae9b9cef73834b7b34d49578a35ad1440d617": 2
+        }
+      }
+    }
+  ],
+  "export": {
+    "kind": "approved_benchmark_subset",
+    "source_file": "multilingual-realistic-v1-review-working.json",
+    "source_sha256": "990c4ce1e2da3da05c17e8f9eba239973387f85b5ea964185983a0427164cbfa",
+    "source_review_status_counts": {
+      "approved": 3,
+      "human_reviewed": 69,
+      "pending": 0,
+      "rejected": 0
+    },
+    "selected_query_ids": [
+      "academic-q01",
+      "academic-q02",
+      "academic-q03"
+    ]
+  }
+}

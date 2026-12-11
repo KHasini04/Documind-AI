@@ -1,0 +1,174 @@
+{
+  "corpus_only_validation": "PASS",
+  "full_benchmark_validation": "PASS",
+  "benchmark_validation_summary": {
+    "version": "multilingual-native-v1",
+    "documents": 4,
+    "chunks": 60,
+    "queries": 48,
+    "document_languages": {
+      "te": 2,
+      "hi": 2
+    },
+    "languages": {
+      "te": 18,
+      "en": 8,
+      "hi": 18,
+      "mixed": 4
+    },
+    "categories": {
+      "reference_keyword": 14,
+      "semantic_paraphrase": 13,
+      "terminology_mismatch": 4,
+      "multi_condition": 4,
+      "no_evidence": 8,
+      "table_evidence": 2,
+      "numerical_date": 3
+    },
+    "review_status": {
+      "approved": 24,
+      "draft_unreviewed": 24
+    },
+    "positive_judgments": 59,
+    "no_evidence": 8
+  },
+  "documents": 4,
+  "chunks": 60,
+  "questions": 48,
+  "languages": {
+    "te": 2,
+    "hi": 2
+  },
+  "chunks_by_language": {
+    "te": 42,
+    "hi": 18
+  },
+  "query_distribution": {
+    "by_language": {
+      "te": 18,
+      "en": 8,
+      "hi": 18,
+      "mixed": 4
+    },
+    "by_category": {
+      "reference_keyword": 14,
+      "semantic_paraphrase": 13,
+      "terminology_mismatch": 4,
+      "multi_condition": 4,
+      "no_evidence": 8,
+      "table_evidence": 2,
+      "numerical_date": 3
+    },
+    "by_document": {
+      "te-language-resources": 12,
+      "te-teacher-sustainability": 12,
+      "hi-water-security": 12,
+      "hi-metrology": 12
+    },
+    "by_answerability": {
+      "answerable": 40,
+      "unanswerable": 8
+    },
+    "by_review_status": {
+      "approved": 24,
+      "draft_unreviewed": 24
+    }
+  },
+  "preserved_existing_document": "PASS: source files verified; production-aligned chunking applied",
+  "chunk_quality": {
+    "te-language-resources": {
+      "corpus_characters": 32630,
+      "chunks": 21,
+      "min_characters": 847,
+      "max_characters": 1898,
+      "mean_characters": 1551.857142857143,
+      "median_characters": 1713,
+      "under_100_characters": 0,
+      "under_200_characters": 0,
+      "overlapping_span_pairs": 0,
+      "adjacent_gaps": [
+        2
+      ],
+      "exact_duplicate_ordinal_groups": [],
+      "near_duplicate_ordinal_pairs": [],
+      "near_duplicate_rule": "SequenceMatcher(autojunk=False) >= 0.90; exact matches separate"
+    },
+    "te-teacher-sustainability": {
+      "corpus_characters": 30719,
+      "chunks": 21,
+      "min_characters": 267,
+      "max_characters": 1878,
+      "mean_characters": 1472.8095238095239,
+      "median_characters": 1593,
+      "under_100_characters": 0,
+      "under_200_characters": 0,
+      "overlapping_span_pairs": 1,
+      "adjacent_gaps": [
+        -249,
+        2
+      ],
+      "exact_duplicate_ordinal_groups": [],
+      "near_duplicate_ordinal_pairs": [],
+      "near_duplicate_rule": "SequenceMatcher(autojunk=False) >= 0.90; exact matches separate"
+    },
+    "hi-water-security": {
+      "corpus_characters": 8882,
+      "chunks": 8,
+      "min_characters": 458,
+      "max_characters": 1682,
+      "mean_characters": 1136.875,
+      "median_characters": 1038.0,
+      "under_100_characters": 0,
+      "under_200_characters": 0,
+      "overlapping_span_pairs": 1,
+      "adjacent_gaps": [
+        -226,
+        2
+      ],
+      "exact_duplicate_ordinal_groups": [],
+      "near_duplicate_ordinal_pairs": [],
+      "near_duplicate_rule": "SequenceMatcher(autojunk=False) >= 0.90; exact matches separate"
+    },
+    "hi-metrology": {
+      "corpus_characters": 11746,
+      "chunks": 10,
+      "min_characters": 515,
+      "max_characters": 1656,
+      "mean_characters": 1172.7,
+      "median_characters": 1207.0,
+      "under_100_characters": 0,
+      "under_200_characters": 0,
+      "overlapping_span_pairs": 0,
+      "adjacent_gaps": [
+        2
+      ],
+      "exact_duplicate_ordinal_groups": [],
+      "near_duplicate_ordinal_pairs": [],
+      "near_duplicate_rule": "SequenceMatcher(autojunk=False) >= 0.90; exact matches separate"
+    }
+  },
+  "protected_v1_hashes_matching": 16,
+  "source_hashes": {
+    "te-language-resources.source.html": "e59621d359a49b118745ffbd8cc40bbf995c39f2ee2cbf4e637bd1ef5f76eb3c",
+    "te-teacher-sustainability.source.html": "8de02385c5eb5cecd7c754bec7ea61e3aaa9e5b91fd9d25638a01e0095b55c67",
+    "hi-water-security.source.html": "02ef332ccaed9964d93823d6988991d8768c701621bc06d3c568f30d84dc12bf",
+    "hi-metrology.source.html": "3dd6554366f2d9225d0784ba0c084684ecc5eb72f5680b35de6c55d9f58c81be"
+  },
+  "checks": [
+    "v2 document metadata",
+    "source SHA-256",
+    "UTF-8 and Unicode offsets",
+    "deterministic chunk IDs",
+    "production-aligned chunking validation",
+    "complete article-body extraction",
+    "source-to-corpus mapping",
+    "contact-pattern exclusion",
+    "no placeholder questions",
+    "protected asset SHA-256"
+  ],
+  "limitations": [
+    "Language origin and rights are source-evidence assessments, not human approval.",
+    "Hindi external processing is unresolved (null); Gemini gate rejects it.",
+    "Automated contact scan is not a general personal-data detector."
+  ]
+}

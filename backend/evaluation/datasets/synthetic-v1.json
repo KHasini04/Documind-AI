@@ -1,0 +1,281 @@
+{
+  "version": "synthetic-v1",
+  "label_status": "synthetic_author_labels_not_human_validated",
+  "pipeline_version": "eval-v1",
+  "documents": [
+    {
+      "id": "en-doc",
+      "language": "en",
+      "chunks": [
+        {
+          "id": "a91ccf1dee4a4a1619ae09d44a9eaea80ae8833567bcb69c656f2500cb583d67",
+          "label": "en-c1",
+          "text": "Invoice REF-EN101 totals 4500 rupees.",
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null
+        },
+        {
+          "id": "6395b7db0873acc3e2ce584705eccef81bcb52bd79e673bdd355a89e6640987d",
+          "label": "en-c2",
+          "text": "Payment is due on 17 November 2026. Late payments incur a fee.",
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null
+        },
+        {
+          "id": "530ab90f071a10619566232bd2c9059591b471c939bfefc323a12fab5a71bdb3",
+          "label": "en-c3",
+          "text": "Refund requests are accepted within 30 days. Contact support for assistance.",
+          "source_kind": "paragraph",
+          "source_index": 3,
+          "page_number": null
+        }
+      ]
+    },
+    {
+      "id": "te-doc",
+      "language": "te",
+      "chunks": [
+        {
+          "id": "64950aa20caca63a77bc3e22db19006c3c19fa902ec5d2a73e8d799323a52aca",
+          "label": "te-c1",
+          "text": "బిల్లు REF-TE101 మొత్తం 4500 రూపాయలు.",
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null
+        },
+        {
+          "id": "501dfa1872a32d952a9406052a1eff334affe031f7caa94220eede6d2bb5c38b",
+          "label": "te-c2",
+          "text": "చెల్లింపు గడువు 17 నవంబర్ 2026. ఆలస్య చెల్లింపులకు రుసుము ఉంటుంది.",
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null
+        },
+        {
+          "id": "91e57e113047f702b18f046624e1e75cc0b20c89d8494ffb3f5103af2fa5925c",
+          "label": "te-c3",
+          "text": "వాపసు అభ్యర్థనలను 30 రోజులలో సమర్పించాలి. సహాయం కోసం సంప్రదించండి.",
+          "source_kind": "paragraph",
+          "source_index": 3,
+          "page_number": null
+        }
+      ]
+    },
+    {
+      "id": "hi-doc",
+      "language": "hi",
+      "chunks": [
+        {
+          "id": "cdb25925e7bfe6a96ed54bfc5d2b712923ea2a68b95b67568e671cf18f9a31bc",
+          "label": "hi-c1",
+          "text": "चालान REF-HI101 की कुल राशि 4500 रुपये है।",
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null
+        },
+        {
+          "id": "e3eb1f30b61b55e2096d7c6ac9f6bb6191fb7d05c881d8c013449da35b7e8a0c",
+          "label": "hi-c2",
+          "text": "भुगतान की अंतिम तिथि 17 नवंबर 2026 है। देरी पर शुल्क लगेगा।",
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null
+        },
+        {
+          "id": "1b2d1948382ff57e4c977b1c936903586859de177b2975cf6a12af7ee8a748a1",
+          "label": "hi-c3",
+          "text": "धनवापसी का अनुरोध 30 दिनों के भीतर करें। सहायता के लिए संपर्क करें।",
+          "source_kind": "paragraph",
+          "source_index": 3,
+          "page_number": null
+        }
+      ]
+    },
+    {
+      "id": "mixed-doc",
+      "language": "mixed",
+      "chunks": [
+        {
+          "id": "ae74a337ba8f7c166142a208b78ca87cdabb1de048d990631c0fbd51cc56e39d",
+          "label": "mixed-c1",
+          "text": "Invoice REF-MX101 మొత్తం 4500 रुपये.",
+          "source_kind": "paragraph",
+          "source_index": 1,
+          "page_number": null
+        },
+        {
+          "id": "72da9234e042e82277d358ef0da3c6fdb763e8ecbad20d3a601c56577b19983c",
+          "label": "mixed-c2",
+          "text": "Payment గడువు 17 November 2026. ఆలస్యం అయితే late fee.",
+          "source_kind": "paragraph",
+          "source_index": 2,
+          "page_number": null
+        },
+        {
+          "id": "bde920ad0604dc7723d8501431bb390206a4d3a35428c9158b0cde273a18ee8e",
+          "label": "mixed-c3",
+          "text": "Refund అభ్యర్థన 30 दिनों में submit చేయాలి.",
+          "source_kind": "paragraph",
+          "source_index": 3,
+          "page_number": null
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "en-q1",
+      "document_id": "en-doc",
+      "language": "en",
+      "category": "reference_keyword",
+      "text": "What is the total for REF-EN101?",
+      "relevance": {
+        "a91ccf1dee4a4a1619ae09d44a9eaea80ae8833567bcb69c656f2500cb583d67": 3
+      }
+    },
+    {
+      "id": "en-q2",
+      "document_id": "en-doc",
+      "language": "en",
+      "category": "semantic_paraphrase",
+      "text": "When must the bill be settled to avoid an extra charge?",
+      "relevance": {
+        "6395b7db0873acc3e2ce584705eccef81bcb52bd79e673bdd355a89e6640987d": 3
+      }
+    },
+    {
+      "id": "en-q3",
+      "document_id": "en-doc",
+      "language": "en",
+      "category": "numerical",
+      "text": "How many days are allowed for a refund?",
+      "relevance": {
+        "530ab90f071a10619566232bd2c9059591b471c939bfefc323a12fab5a71bdb3": 3
+      }
+    },
+    {
+      "id": "en-q4",
+      "document_id": "en-doc",
+      "language": "en",
+      "category": "no_evidence",
+      "text": "What is the office Wi-Fi password?",
+      "relevance": {}
+    },
+    {
+      "id": "te-q1",
+      "document_id": "te-doc",
+      "language": "te",
+      "category": "reference_keyword",
+      "text": "REF-TE101 బిల్లు మొత్తం ఎంత?",
+      "relevance": {
+        "64950aa20caca63a77bc3e22db19006c3c19fa902ec5d2a73e8d799323a52aca": 3
+      }
+    },
+    {
+      "id": "te-q2",
+      "document_id": "te-doc",
+      "language": "te",
+      "category": "semantic_paraphrase",
+      "text": "అదనపు రుసుము లేకుండా డబ్బు ఎప్పుడు చెల్లించాలి?",
+      "relevance": {
+        "501dfa1872a32d952a9406052a1eff334affe031f7caa94220eede6d2bb5c38b": 3
+      }
+    },
+    {
+      "id": "te-q3",
+      "document_id": "te-doc",
+      "language": "te",
+      "category": "numerical",
+      "text": "వాపసు కోసం ఎన్ని రోజులు ఉన్నాయి?",
+      "relevance": {
+        "91e57e113047f702b18f046624e1e75cc0b20c89d8494ffb3f5103af2fa5925c": 3
+      }
+    },
+    {
+      "id": "te-q4",
+      "document_id": "te-doc",
+      "language": "te",
+      "category": "no_evidence",
+      "text": "కార్యాలయం వైఫై పాస్‌వర్డ్ ఏమిటి?",
+      "relevance": {}
+    },
+    {
+      "id": "hi-q1",
+      "document_id": "hi-doc",
+      "language": "hi",
+      "category": "reference_keyword",
+      "text": "REF-HI101 की कुल राशि क्या है?",
+      "relevance": {
+        "cdb25925e7bfe6a96ed54bfc5d2b712923ea2a68b95b67568e671cf18f9a31bc": 3
+      }
+    },
+    {
+      "id": "hi-q2",
+      "document_id": "hi-doc",
+      "language": "hi",
+      "category": "semantic_paraphrase",
+      "text": "अतिरिक्त शुल्क से बचने के लिए पैसे कब जमा करने होंगे?",
+      "relevance": {
+        "e3eb1f30b61b55e2096d7c6ac9f6bb6191fb7d05c881d8c013449da35b7e8a0c": 3
+      }
+    },
+    {
+      "id": "hi-q3",
+      "document_id": "hi-doc",
+      "language": "hi",
+      "category": "numerical",
+      "text": "धनवापसी के लिए कितने दिन हैं?",
+      "relevance": {
+        "1b2d1948382ff57e4c977b1c936903586859de177b2975cf6a12af7ee8a748a1": 3
+      }
+    },
+    {
+      "id": "hi-q4",
+      "document_id": "hi-doc",
+      "language": "hi",
+      "category": "no_evidence",
+      "text": "कार्यालय का वाईफाई पासवर्ड क्या है?",
+      "relevance": {}
+    },
+    {
+      "id": "mixed-q1",
+      "document_id": "mixed-doc",
+      "language": "mixed",
+      "category": "reference_keyword",
+      "text": "REF-MX101 మొత్తం amount कितना?",
+      "relevance": {
+        "ae74a337ba8f7c166142a208b78ca87cdabb1de048d990631c0fbd51cc56e39d": 3
+      }
+    },
+    {
+      "id": "mixed-q2",
+      "document_id": "mixed-doc",
+      "language": "mixed",
+      "category": "semantic_paraphrase",
+      "text": "Late fee లేకుండా पैसे ఎప్పుడు ఇవ్వాలి?",
+      "relevance": {
+        "72da9234e042e82277d358ef0da3c6fdb763e8ecbad20d3a601c56577b19983c": 3
+      }
+    },
+    {
+      "id": "mixed-q3",
+      "document_id": "mixed-doc",
+      "language": "mixed",
+      "category": "numerical",
+      "text": "Refund కోసం कितने days ఉన్నాయి?",
+      "relevance": {
+        "bde920ad0604dc7723d8501431bb390206a4d3a35428c9158b0cde273a18ee8e": 3
+      }
+    },
+    {
+      "id": "mixed-q4",
+      "document_id": "mixed-doc",
+      "language": "mixed",
+      "category": "no_evidence",
+      "text": "Office Wi-Fi పాస్‌వర్డ్ क्या है?",
+      "relevance": {}
+    }
+  ]
+}

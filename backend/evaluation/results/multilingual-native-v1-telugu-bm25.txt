@@ -1,0 +1,46 @@
+OFFICIAL — APPROVED QUESTIONS ONLY
+Dataset review label: approved
+Question review counts: approved=24, human_reviewed=0, pending=0, rejected=0
+BM25 LEXICAL RETRIEVAL — no embeddings or Gemini calls
+Dataset: multilingual-native-v1; K=3; candidates=10
+method recall precision MRR(returned list) nDCG hit_rate empty_accuracy mean_ms
+bm25 0.8042 0.4167 0.8458 0.7814 0.9500 0.0000 4.0317
+Grouped metrics: method group N answerable unanswerable recall precision MRR nDCG hit_rate empty_accuracy nonempty_rate answerable_empty_rate returned_count top_k_returned_count
+bm25 answerability:answerable 20 20 0 0.8042 0.4167 0.8458 0.7814 0.9500 n/a n/a 0.0000 8.4500 2.9000
+bm25 answerability:unanswerable 4 0 4 n/a n/a n/a n/a n/a 0.0000 1.0000 n/a 9.5000 3.0000
+bm25 category:multi_condition 2 2 0 0.5000 0.3333 0.6250 0.5000 0.5000 n/a n/a 0.0000 10.0000 3.0000
+bm25 category:multi_condition/answerability:answerable 2 2 0 0.5000 0.3333 0.6250 0.5000 0.5000 n/a n/a 0.0000 10.0000 3.0000
+bm25 category:no_evidence 4 0 4 n/a n/a n/a n/a n/a 0.0000 1.0000 n/a 9.5000 3.0000
+bm25 category:no_evidence/answerability:unanswerable 4 0 4 n/a n/a n/a n/a n/a 0.0000 1.0000 n/a 9.5000 3.0000
+bm25 category:reference_keyword 8 8 0 0.9688 0.4583 0.9167 0.9275 1.0000 n/a n/a 0.0000 7.5000 2.7500
+bm25 category:reference_keyword/answerability:answerable 8 8 0 0.9688 0.4583 0.9167 0.9275 1.0000 n/a n/a 0.0000 7.5000 2.7500
+bm25 category:semantic_paraphrase 6 6 0 0.6667 0.4444 0.8889 0.7035 1.0000 n/a n/a 0.0000 8.6667 3.0000
+bm25 category:semantic_paraphrase/answerability:answerable 6 6 0 0.6667 0.4444 0.8889 0.7035 1.0000 n/a n/a 0.0000 8.6667 3.0000
+bm25 category:table_evidence 2 2 0 1.0000 0.3333 0.7500 0.8155 1.0000 n/a n/a 0.0000 8.5000 3.0000
+bm25 category:table_evidence/answerability:answerable 2 2 0 1.0000 0.3333 0.7500 0.8155 1.0000 n/a n/a 0.0000 8.5000 3.0000
+bm25 category:terminology_mismatch 2 2 0 0.6667 0.3333 0.7500 0.6786 1.0000 n/a n/a 0.0000 10.0000 3.0000
+bm25 category:terminology_mismatch/answerability:answerable 2 2 0 0.6667 0.3333 0.7500 0.6786 1.0000 n/a n/a 0.0000 10.0000 3.0000
+bm25 document_language:te 24 20 4 0.8042 0.4167 0.8458 0.7814 0.9500 0.0000 1.0000 0.0000 8.6250 2.9167
+bm25 document_language:te/answerability:answerable 20 20 0 0.8042 0.4167 0.8458 0.7814 0.9500 n/a n/a 0.0000 8.4500 2.9000
+bm25 document_language:te/answerability:unanswerable 4 0 4 n/a n/a n/a n/a n/a 0.0000 1.0000 n/a 9.5000 3.0000
+bm25 language:en 4 4 0 0.8333 0.3333 0.6667 0.6482 1.0000 n/a n/a 0.0000 5.2500 3.0000
+bm25 language:en/answerability:answerable 4 4 0 0.8333 0.3333 0.6667 0.6482 1.0000 n/a n/a 0.0000 5.2500 3.0000
+bm25 language:hi 2 2 0 1.0000 0.3333 1.0000 1.0000 1.0000 n/a n/a 0.0000 4.0000 2.0000
+bm25 language:hi/answerability:answerable 2 2 0 1.0000 0.3333 1.0000 1.0000 1.0000 n/a n/a 0.0000 4.0000 2.0000
+bm25 language:mixed 2 2 0 0.6667 0.3333 0.7500 0.6786 1.0000 n/a n/a 0.0000 10.0000 3.0000
+bm25 language:mixed/answerability:answerable 2 2 0 0.6667 0.3333 0.7500 0.6786 1.0000 n/a n/a 0.0000 10.0000 3.0000
+bm25 language:te 16 12 4 0.7847 0.4722 0.8958 0.8066 0.9167 0.0000 1.0000 0.0000 9.8750 3.0000
+bm25 language:te/answerability:answerable 12 12 0 0.7847 0.4722 0.8958 0.8066 0.9167 n/a n/a 0.0000 10.0000 3.0000
+bm25 language:te/answerability:unanswerable 4 0 4 n/a n/a n/a n/a n/a 0.0000 1.0000 n/a 9.5000 3.0000
+bm25 language_pair:en->te 4 4 0 0.8333 0.3333 0.6667 0.6482 1.0000 n/a n/a 0.0000 5.2500 3.0000
+bm25 language_pair:en->te/answerability:answerable 4 4 0 0.8333 0.3333 0.6667 0.6482 1.0000 n/a n/a 0.0000 5.2500 3.0000
+bm25 language_pair:hi->te 2 2 0 1.0000 0.3333 1.0000 1.0000 1.0000 n/a n/a 0.0000 4.0000 2.0000
+bm25 language_pair:hi->te/answerability:answerable 2 2 0 1.0000 0.3333 1.0000 1.0000 1.0000 n/a n/a 0.0000 4.0000 2.0000
+bm25 language_pair:mixed->te 2 2 0 0.6667 0.3333 0.7500 0.6786 1.0000 n/a n/a 0.0000 10.0000 3.0000
+bm25 language_pair:mixed->te/answerability:answerable 2 2 0 0.6667 0.3333 0.7500 0.6786 1.0000 n/a n/a 0.0000 10.0000 3.0000
+bm25 language_pair:te->te 16 12 4 0.7847 0.4722 0.8958 0.8066 0.9167 0.0000 1.0000 0.0000 9.8750 3.0000
+bm25 language_pair:te->te/answerability:answerable 12 12 0 0.7847 0.4722 0.8958 0.8066 0.9167 n/a n/a 0.0000 10.0000 3.0000
+bm25 language_pair:te->te/answerability:unanswerable 4 0 4 n/a n/a n/a n/a n/a 0.0000 1.0000 n/a 9.5000 3.0000
+bm25 overall 24 20 4 0.8042 0.4167 0.8458 0.7814 0.9500 0.0000 1.0000 0.0000 8.6250 2.9167
+bm25 overall/answerability:answerable 20 20 0 0.8042 0.4167 0.8458 0.7814 0.9500 n/a n/a 0.0000 8.4500 2.9000
+bm25 overall/answerability:unanswerable 4 0 4 n/a n/a n/a n/a n/a 0.0000 1.0000 n/a 9.5000 3.0000

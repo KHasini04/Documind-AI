@@ -1,0 +1,6 @@
+OFFLINE HASH SIMULATION — not real-world relevance evidence
+Dataset: synthetic-v1; K=2; candidates=3
+method recall precision MRR(returned list) nDCG hit_rate empty_accuracy mean_ms
+bm25 0.9167 0.4583 0.8750 0.8859 0.9167 0.5000 0.4840
+dense 1.0000 0.5000 0.9167 0.9385 1.0000 0.0000 3.9448
+hybrid 1.0000 0.5000 0.9167 0.9385 1.0000 0.0000 4.4948
